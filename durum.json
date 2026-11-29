@@ -391,22 +391,22 @@
   "duyurular": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-11-29T05:29:09+03:00"
+   "son_basari": "2026-11-29T05:41:39+03:00"
   },
   "etkinlikler": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-11-29T05:28:10+03:00"
+   "son_basari": "2026-11-29T05:41:39+03:00"
   },
   "seminerler": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-11-29T05:28:10+03:00"
+   "son_basari": "2026-11-29T05:41:39+03:00"
   }
  },
  "son_okuma": {
-  "zaman": "2026-11-29T05:29:09+03:00",
-  "yontem": "tarayici",
+  "zaman": "2026-11-29T05:41:39+03:00",
+  "yontem": "api",
   "en_yeni": [
    {
     "baslik": "Fitness sektörünün hızlı büyümesinin arkasında hangi faktörler var? | Spor 360",
@@ -844,6 +844,10 @@
   "2026-11-29T05|46213781878": [
    27,
    1
+  ],
+  "2026-11-29T05|46216125654": [
+   11,
+   0
   ]
  },
  "son_rapor": "2026-11-28",
