@@ -391,17 +391,23 @@
   "duyurular": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-11-29T15:29:48+03:00"
+   "son_basari": "2026-11-29T15:29:48+03:00",
+   "son_hata": "api: HTTP 403 | tarayıcı: HTTP 403",
+   "hata_baslangic": "2026-11-29T15:32:10+03:00"
   },
   "etkinlikler": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-11-29T15:26:48+03:00"
+   "son_basari": "2026-11-29T15:26:48+03:00",
+   "son_hata": "api: HTTP 403 | tarayıcı: HTTP 403",
+   "hata_baslangic": "2026-11-29T15:32:10+03:00"
   },
   "seminerler": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-11-29T15:26:48+03:00"
+   "son_basari": "2026-11-29T15:26:48+03:00",
+   "son_hata": "api: HTTP 403 | tarayıcı: HTTP 403",
+   "hata_baslangic": "2026-11-29T15:32:10+03:00"
   }
  },
  "son_okuma": {
@@ -840,6 +846,10 @@
   "2026-11-29T15|46260046768": [
    29,
    0
+  ],
+  "2026-11-29T15|46262648835": [
+   0,
+   1
   ]
  },
  "son_rapor": "2026-11-29",
