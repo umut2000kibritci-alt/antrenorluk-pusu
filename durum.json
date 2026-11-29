@@ -391,9 +391,7 @@
   "duyurular": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-11-29T09:59:39+03:00",
-   "son_hata": "api: HTTP 403 | tarayıcı: HTTP 403",
-   "hata_baslangic": "2026-11-29T10:04:26+03:00"
+   "son_basari": "2026-11-29T10:05:22+03:00"
   },
   "etkinlikler": {
    "kor": false,
@@ -411,7 +409,7 @@
   }
  },
  "son_okuma": {
-  "zaman": "2026-11-29T09:59:39+03:00",
+  "zaman": "2026-11-29T10:05:22+03:00",
   "yontem": "tarayici",
   "en_yeni": [
    {
@@ -848,7 +846,7 @@
    1
   ],
   "2026-11-29T10|46236192164": [
-   0,
+   1,
    1
   ]
  },
