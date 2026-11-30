@@ -392,29 +392,42 @@
    "link": "https://tvgfbf.gov.tr/duyurular/bursa-1kademe-temel-antrenor-kurs-duyurusu-bilek-guresi",
    "kategori": "Bilek Güreşi Duyuruları",
    "ilk": "2026-11-30T11:48:48+03:00"
+  },
+  "duyuru:950": {
+   "baslik": "BİLEK GÜREŞİ ADAY HAKEM KURSU DUYURULARIMIZ",
+   "tarih": "2026-11-30 16:16",
+   "link": "https://tvgfbf.gov.tr/duyurular/bilek-guresi-aday-hakem-kursu-duyurularimiz",
+   "kategori": "Bilek Güreşi Duyuruları",
+   "ilk": "2026-11-30T16:18:59+03:00"
   }
  },
  "kaynaklar": {
   "duyurular": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-11-30T16:11:59+03:00"
+   "son_basari": "2026-11-30T16:18:59+03:00"
   },
   "etkinlikler": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-11-30T16:11:59+03:00"
+   "son_basari": "2026-11-30T16:16:59+03:00"
   },
   "seminerler": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-11-30T16:11:59+03:00"
+   "son_basari": "2026-11-30T16:16:59+03:00"
   }
  },
  "son_okuma": {
-  "zaman": "2026-11-30T16:11:59+03:00",
+  "zaman": "2026-11-30T16:18:59+03:00",
   "yontem": "api",
   "en_yeni": [
+   {
+    "baslik": "BİLEK GÜREŞİ ADAY HAKEM KURSU DUYURULARIMIZ",
+    "tarih": "2026-11-30 16:16",
+    "link": "https://tvgfbf.gov.tr/duyurular/bilek-guresi-aday-hakem-kursu-duyurularimiz",
+    "kategori": "Bilek Güreşi Duyuruları"
+   },
    {
     "baslik": "BURSA 1.Kademe Temel Antrenör Kurs Duyurusu (BİLEK GÜREŞİ)",
     "tarih": "2026-11-30 12:28",
@@ -426,12 +439,6 @@
     "tarih": "2026-11-28 16:01",
     "link": "https://tvgfbf.gov.tr/duyurular/fitness-sektorunun-hizli-buyumesinin-arkasinda-hangi-faktorler-var-spor-360",
     "kategori": "Haberler"
-   },
-   {
-    "baslik": "GAZİANTEP 1./2. KADEME Antrenör Kurs Duyurusu (Yüz Yüze)",
-    "tarih": "2026-11-27 14:24",
-    "link": "https://tvgfbf.gov.tr/duyurular/gaziantep-12-kademe-antrenor-kurs-duyurusu-yuz-yuze",
-    "kategori": "Vücut Geliştirme Duyuruları"
    }
   ]
  },
@@ -845,7 +852,7 @@
    0
   ],
   "2026-11-30T16|46424133557": [
-   11,
+   18,
    0
   ]
  },
