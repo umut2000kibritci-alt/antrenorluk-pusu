@@ -406,29 +406,42 @@
    "link": "https://tvgfbf.gov.tr/duyurular/bilek-guresi-aday-hakem-kursumuz",
    "kategori": "Bilek Güreşi Duyuruları",
    "ilk": "2026-12-01T12:05:31+03:00"
+  },
+  "duyuru:952": {
+   "baslik": "BURSA 2.Kademe Temel Antrenör Kurs Duyurusu (BİLEK GÜREŞİ)",
+   "tarih": "2026-12-01 16:45",
+   "link": "https://tvgfbf.gov.tr/duyurular/bursa-2kademe-temel-antrenor-kurs-duyurusu-bilek-guresi",
+   "kategori": "Bilek Güreşi Duyuruları",
+   "ilk": "2026-12-01T16:47:42+03:00"
   }
  },
  "kaynaklar": {
   "duyurular": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-01T16:41:42+03:00"
+   "son_basari": "2026-12-01T16:47:42+03:00"
   },
   "etkinlikler": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-01T16:41:42+03:00"
+   "son_basari": "2026-12-01T16:46:42+03:00"
   },
   "seminerler": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-01T16:41:42+03:00"
+   "son_basari": "2026-12-01T16:46:42+03:00"
   }
  },
  "son_okuma": {
-  "zaman": "2026-12-01T16:41:42+03:00",
+  "zaman": "2026-12-01T16:47:42+03:00",
   "yontem": "api",
   "en_yeni": [
+   {
+    "baslik": "BURSA 2.Kademe Temel Antrenör Kurs Duyurusu (BİLEK GÜREŞİ)",
+    "tarih": "2026-12-01 16:45",
+    "link": "https://tvgfbf.gov.tr/duyurular/bursa-2kademe-temel-antrenor-kurs-duyurusu-bilek-guresi",
+    "kategori": "Bilek Güreşi Duyuruları"
+   },
    {
     "baslik": "ORDU BİLEK GÜREŞİ ADAY HAKEM KURSUMUZ",
     "tarih": "2026-12-01 12:00",
@@ -439,12 +452,6 @@
     "baslik": "BİNGOL- MALATYA- VAN BİLEK GÜREŞİ ADAY HAKEM KURSU DUYURULARIMIZ",
     "tarih": "2026-11-30 16:16",
     "link": "https://tvgfbf.gov.tr/duyurular/bilek-guresi-aday-hakem-kursu-duyurularimiz",
-    "kategori": "Bilek Güreşi Duyuruları"
-   },
-   {
-    "baslik": "BURSA 1.Kademe Temel Antrenör Kurs Duyurusu (BİLEK GÜREŞİ)",
-    "tarih": "2026-11-30 12:28",
-    "link": "https://tvgfbf.gov.tr/duyurular/bursa-1kademe-temel-antrenor-kurs-duyurusu-bilek-guresi",
     "kategori": "Bilek Güreşi Duyuruları"
    }
   ]
@@ -859,7 +866,7 @@
    0
   ],
   "2026-12-01T16|46657101572": [
-   11,
+   17,
    0
   ]
  },
