@@ -420,13 +420,20 @@
    "link": "https://tvgfbf.gov.tr/duyurular/turkiye-sampiyonasi-avrupa-sampiyonasi-ve-milli-takim-secmeleri",
    "kategori": "Vücut Geliştirme Duyuruları",
    "ilk": "2026-12-01T21:14:36+03:00"
+  },
+  "duyuru:954": {
+   "baslik": "World Sports Istanbul 2027",
+   "tarih": "2026-12-02 19:58",
+   "link": "https://tvgfbf.gov.tr/duyurular/world-sports-istanbul-2027",
+   "kategori": "Vücut Geliştirme Duyuruları",
+   "ilk": "2026-12-02T20:00:48+03:00"
   }
  },
  "kaynaklar": {
   "duyurular": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-02T19:59:48+03:00"
+   "son_basari": "2026-12-02T20:00:48+03:00"
   },
   "etkinlikler": {
    "kor": false,
@@ -440,9 +447,15 @@
   }
  },
  "son_okuma": {
-  "zaman": "2026-12-02T19:59:48+03:00",
+  "zaman": "2026-12-02T20:00:48+03:00",
   "yontem": "api",
   "en_yeni": [
+   {
+    "baslik": "World Sports Istanbul 2027",
+    "tarih": "2026-12-02 19:58",
+    "link": "https://tvgfbf.gov.tr/duyurular/world-sports-istanbul-2027",
+    "kategori": "Vücut Geliştirme Duyuruları"
+   },
    {
     "baslik": "Türkiye Şampiyonası, Avrupa Şampiyonası ve Milli Takım Seçmeleri",
     "tarih": "2026-12-01 21:12",
@@ -454,24 +467,10 @@
     "tarih": "2026-12-01 16:45",
     "link": "https://tvgfbf.gov.tr/duyurular/bursa-2kademe-temel-antrenor-kurs-duyurusu-bilek-guresi",
     "kategori": "Bilek Güreşi Duyuruları"
-   },
-   {
-    "baslik": "ORDU BİLEK GÜREŞİ ADAY HAKEM KURSUMUZ",
-    "tarih": "2026-12-01 12:00",
-    "link": "https://tvgfbf.gov.tr/duyurular/bilek-guresi-aday-hakem-kursumuz",
-    "kategori": "Bilek Güreşi Duyuruları"
    }
   ]
  },
  "istatistik": {
-  "2026-11-30T19|46456927463": [
-   28,
-   0
-  ],
-  "2026-11-30T19|46462733896": [
-   28,
-   0
-  ],
   "2026-11-30T20|46468467811": [
    29,
    0
@@ -862,6 +861,10 @@
   ],
   "2026-12-02T19|46926143277": [
    29,
+   0
+  ],
+  "2026-12-02T20|46926143277": [
+   1,
    0
   ]
  },
