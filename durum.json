@@ -441,27 +441,34 @@
    "link": "https://tvgfbf.gov.tr/duyurular/vucut-gelistirme-fitness-turkiye-sampiyonasi-ve-dunya-sampiyonasi-milli-takim-secmeleri-2027",
    "kategori": "Vücut Geliştirme Duyuruları",
    "ilk": "2026-12-04T21:27:23+03:00"
+  },
+  "etkinlik:51": {
+   "baslik": "Vücut Geliştirme & Fitness Türkiye Şampiyonası ve Dünya Şampiyonası Milli Takım Seçmeleri 2027",
+   "tarih": "2026-12-04 21:19",
+   "link": "https://tvgfbf.gov.tr/etkinlikler/vucut-gelistirme-fitness-turkiye-sampiyonasi-ve-dunya-sampiyonasi-milli-takim-secmeleri-2027",
+   "kategori": "Yarışma",
+   "ilk": "2026-12-04T21:28:24+03:00"
   }
  },
  "kaynaklar": {
   "duyurular": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-04T21:27:24+03:00"
+   "son_basari": "2026-12-04T21:28:23+03:00"
   },
   "etkinlikler": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-04T21:23:23+03:00"
+   "son_basari": "2026-12-04T21:28:24+03:00"
   },
   "seminerler": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-04T21:23:23+03:00"
+   "son_basari": "2026-12-04T21:28:24+03:00"
   }
  },
  "son_okuma": {
-  "zaman": "2026-12-04T21:27:24+03:00",
+  "zaman": "2026-12-04T21:28:23+03:00",
   "yontem": "api",
   "en_yeni": [
    {
@@ -882,7 +889,7 @@
    0
   ],
   "2026-12-04T21|47393138650": [
-   25,
+   26,
    0
   ]
  },
