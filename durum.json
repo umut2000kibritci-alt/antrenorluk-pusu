@@ -455,18 +455,18 @@
    "kor": false,
    "baz_alindi": true,
    "son_basari": "2026-12-06T01:04:11+03:00",
-   "son_hata": "api: ConnectTimeout | tarayıcı: Page.goto: net::ERR_ADDRESS_UNREACHABLE at https://tvgfbf.gov.tr/duyurular",
+   "son_hata": "api: ConnectTimeout | tarayıcı: Page.goto: Timeout 60000ms exceeded.",
    "hata_baslangic": "2026-12-06T01:05:43+03:00"
   },
   "etkinlikler": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-06T01:02:12+03:00"
+   "son_basari": "2026-12-06T01:08:14+03:00"
   },
   "seminerler": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-06T01:02:12+03:00"
+   "son_basari": "2026-12-06T01:08:15+03:00"
   }
  },
  "son_okuma": {
@@ -900,7 +900,7 @@
   ],
   "2026-12-06T01|47574400186": [
    3,
-   1
+   2
   ]
  },
  "son_rapor": "2026-12-05",
