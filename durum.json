@@ -454,9 +454,7 @@
   "duyurular": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-06T10:59:42+03:00",
-   "son_hata": "api: HTTP 403 | tarayıcı: HTTP 403",
-   "hata_baslangic": "2026-12-06T11:02:10+03:00"
+   "son_basari": "2026-12-06T11:03:08+03:00"
   },
   "etkinlikler": {
    "kor": false,
@@ -474,8 +472,8 @@
   }
  },
  "son_okuma": {
-  "zaman": "2026-12-06T10:59:42+03:00",
-  "yontem": "api",
+  "zaman": "2026-12-06T11:03:08+03:00",
+  "yontem": "tarayici",
   "en_yeni": [
    {
     "baslik": "Vücut Geliştirme & Fitness Türkiye Şampiyonası ve Dünya Şampiyonası Milli Takım Seçmeleri 2027",
@@ -907,7 +905,7 @@
    0
   ],
   "2026-12-06T11|47625654187": [
-   0,
+   1,
    1
   ]
  },
