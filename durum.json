@@ -454,22 +454,22 @@
   "duyurular": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-07T22:59:06+03:00"
+   "son_basari": "2026-12-07T23:15:03+03:00"
   },
   "etkinlikler": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-07T22:56:06+03:00"
+   "son_basari": "2026-12-07T23:15:03+03:00"
   },
   "seminerler": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-07T22:56:07+03:00"
+   "son_basari": "2026-12-07T23:15:03+03:00"
   }
  },
  "son_okuma": {
-  "zaman": "2026-12-07T22:59:06+03:00",
-  "yontem": "tarayici",
+  "zaman": "2026-12-07T23:15:03+03:00",
+  "yontem": "api",
   "en_yeni": [
    {
     "baslik": "Vücut Geliştirme & Fitness Türkiye Şampiyonası ve Dünya Şampiyonası Milli Takım Seçmeleri 2027",
@@ -492,14 +492,6 @@
   ]
  },
  "istatistik": {
-  "2026-12-05T22|47557063232": [
-   29,
-   0
-  ],
-  "2026-12-05T22|47559995521": [
-   29,
-   0
-  ],
   "2026-12-05T23|47562859586": [
    11,
    0
@@ -903,6 +895,10 @@
   "2026-12-07T22|47900884908": [
    24,
    1
+  ],
+  "2026-12-07T23|47906336423": [
+   11,
+   0
   ]
  },
  "son_rapor": "2026-12-07",
