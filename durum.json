@@ -448,13 +448,20 @@
    "link": "https://tvgfbf.gov.tr/etkinlikler/vucut-gelistirme-fitness-turkiye-sampiyonasi-ve-dunya-sampiyonasi-milli-takim-secmeleri-2027",
    "kategori": "Yarışma",
    "ilk": "2026-12-04T21:28:24+03:00"
+  },
+  "duyuru:958": {
+   "baslik": "İSTANBUL 1. KADEME (1.GRUP/2. GRUP) Antrenör Kurs Duyurusu (Yüz Yüze)",
+   "tarih": "2026-12-08 17:11",
+   "link": "https://tvgfbf.gov.tr/duyurular/istanbul-1-kademe-1grup2-grup-antrenor-kurs-duyurusu-yuz-yuze",
+   "kategori": "Vücut Geliştirme Duyuruları",
+   "ilk": "2026-12-08T17:15:53+03:00"
   }
  },
  "kaynaklar": {
   "duyurular": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-08T17:11:52+03:00"
+   "son_basari": "2026-12-08T17:15:53+03:00"
   },
   "etkinlikler": {
    "kor": false,
@@ -468,9 +475,15 @@
   }
  },
  "son_okuma": {
-  "zaman": "2026-12-08T17:11:52+03:00",
+  "zaman": "2026-12-08T17:15:53+03:00",
   "yontem": "api",
   "en_yeni": [
+   {
+    "baslik": "İSTANBUL 1. KADEME (1.GRUP/2. GRUP) Antrenör Kurs Duyurusu (Yüz Yüze)",
+    "tarih": "2026-12-08 17:11",
+    "link": "https://tvgfbf.gov.tr/duyurular/istanbul-1-kademe-1grup2-grup-antrenor-kurs-duyurusu-yuz-yuze",
+    "kategori": "Vücut Geliştirme Duyuruları"
+   },
    {
     "baslik": "Vücut Geliştirme & Fitness Türkiye Şampiyonası ve Dünya Şampiyonası Milli Takım Seçmeleri 2027",
     "tarih": "2026-12-04 21:25",
@@ -482,12 +495,6 @@
     "tarih": "2026-12-03 00:36",
     "link": "https://tvgfbf.gov.tr/duyurular/baskanimiz-koray-girgin-ulke-tvde-gundemleri-degerlendirdi",
     "kategori": "Duyurular"
-   },
-   {
-    "baslik": "Türkiye Şampiyonası, Avrupa Şampiyonası ve Milli Takım Seçmeleri",
-    "tarih": "2026-12-01 21:12",
-    "link": "https://tvgfbf.gov.tr/duyurular/turkiye-sampiyonasi-avrupa-sampiyonasi-ve-milli-takim-secmeleri",
-    "kategori": "Vücut Geliştirme Duyuruları"
    }
   ]
  },
@@ -889,7 +896,7 @@
    0
   ],
   "2026-12-08T17|48076433114": [
-   11,
+   15,
    0
   ]
  },
