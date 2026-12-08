@@ -462,13 +462,20 @@
    "link": "https://tvgfbf.gov.tr/duyurular/istanbul-4-kademe-antrenor-kurs-duyurusu-yuz-yuze",
    "kategori": "Vücut Geliştirme Duyuruları",
    "ilk": "2026-12-08T17:19:53+03:00"
+  },
+  "duyuru:957": {
+   "baslik": "2026 HFA Küresel Üye Tutundurma (Retention) Raporu: Yönetici Özeti",
+   "tarih": "2026-12-08 10:20",
+   "link": "https://tvgfbf.gov.tr/duyurular/2026-hfa-kuresel-uye-tutundurma-retention-raporu-yonetici-ozeti",
+   "kategori": "Haberler",
+   "ilk": "2026-12-08T21:54:46+03:00"
   }
  },
  "kaynaklar": {
   "duyurular": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-08T21:52:48+03:00"
+   "son_basari": "2026-12-08T21:54:46+03:00"
   },
   "etkinlikler": {
    "kor": false,
@@ -482,7 +489,7 @@
   }
  },
  "son_okuma": {
-  "zaman": "2026-12-08T21:52:48+03:00",
+  "zaman": "2026-12-08T21:54:46+03:00",
   "yontem": "api",
   "en_yeni": [
    {
@@ -498,10 +505,10 @@
     "kategori": "Vücut Geliştirme Duyuruları"
    },
    {
-    "baslik": "Vücut Geliştirme & Fitness Türkiye Şampiyonası ve Dünya Şampiyonası Milli Takım Seçmeleri 2027",
-    "tarih": "2026-12-04 21:25",
-    "link": "https://tvgfbf.gov.tr/duyurular/vucut-gelistirme-fitness-turkiye-sampiyonasi-ve-dunya-sampiyonasi-milli-takim-secmeleri-2027",
-    "kategori": "Vücut Geliştirme Duyuruları"
+    "baslik": "2026 HFA Küresel Üye Tutundurma (Retention) Raporu: Yönetici Özeti",
+    "tarih": "2026-12-08 10:20",
+    "link": "https://tvgfbf.gov.tr/duyurular/2026-hfa-kuresel-uye-tutundurma-retention-raporu-yonetici-ozeti",
+    "kategori": "Haberler"
    }
   ]
  },
@@ -907,7 +914,7 @@
    0
   ],
   "2026-12-08T21|48131072550": [
-   22,
+   24,
    0
   ]
  },
