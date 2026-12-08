@@ -455,29 +455,42 @@
    "link": "https://tvgfbf.gov.tr/duyurular/istanbul-1-kademe-1grup2-grup-antrenor-kurs-duyurusu-yuz-yuze",
    "kategori": "Vücut Geliştirme Duyuruları",
    "ilk": "2026-12-08T17:15:53+03:00"
+  },
+  "duyuru:959": {
+   "baslik": "İSTANBUL 4. KADEME Antrenör Kurs Duyurusu (Yüz Yüze)",
+   "tarih": "2026-12-08 17:16",
+   "link": "https://tvgfbf.gov.tr/duyurular/istanbul-4-kademe-antrenor-kurs-duyurusu-yuz-yuze",
+   "kategori": "Vücut Geliştirme Duyuruları",
+   "ilk": "2026-12-08T17:19:53+03:00"
   }
  },
  "kaynaklar": {
   "duyurular": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-08T17:15:53+03:00"
+   "son_basari": "2026-12-08T17:19:53+03:00"
   },
   "etkinlikler": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-08T17:11:53+03:00"
+   "son_basari": "2026-12-08T17:16:53+03:00"
   },
   "seminerler": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-08T17:11:53+03:00"
+   "son_basari": "2026-12-08T17:16:53+03:00"
   }
  },
  "son_okuma": {
-  "zaman": "2026-12-08T17:15:53+03:00",
+  "zaman": "2026-12-08T17:19:53+03:00",
   "yontem": "api",
   "en_yeni": [
+   {
+    "baslik": "İSTANBUL 4. KADEME Antrenör Kurs Duyurusu (Yüz Yüze)",
+    "tarih": "2026-12-08 17:16",
+    "link": "https://tvgfbf.gov.tr/duyurular/istanbul-4-kademe-antrenor-kurs-duyurusu-yuz-yuze",
+    "kategori": "Vücut Geliştirme Duyuruları"
+   },
    {
     "baslik": "İSTANBUL 1. KADEME (1.GRUP/2. GRUP) Antrenör Kurs Duyurusu (Yüz Yüze)",
     "tarih": "2026-12-08 17:11",
@@ -489,12 +502,6 @@
     "tarih": "2026-12-04 21:25",
     "link": "https://tvgfbf.gov.tr/duyurular/vucut-gelistirme-fitness-turkiye-sampiyonasi-ve-dunya-sampiyonasi-milli-takim-secmeleri-2027",
     "kategori": "Vücut Geliştirme Duyuruları"
-   },
-   {
-    "baslik": "Başkanımız Koray Girgin Ülke TV'de Gündemleri Değerlendirdi",
-    "tarih": "2026-12-03 00:36",
-    "link": "https://tvgfbf.gov.tr/duyurular/baskanimiz-koray-girgin-ulke-tvde-gundemleri-degerlendirdi",
-    "kategori": "Duyurular"
    }
   ]
  },
@@ -896,7 +903,7 @@
    0
   ],
   "2026-12-08T17|48076433114": [
-   15,
+   19,
    0
   ]
  },
