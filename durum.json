@@ -468,22 +468,22 @@
   "duyurular": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-08T19:59:21+03:00"
+   "son_basari": "2026-12-08T20:11:57+03:00"
   },
   "etkinlikler": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-08T19:57:50+03:00"
+   "son_basari": "2026-12-08T20:11:58+03:00"
   },
   "seminerler": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-08T19:57:50+03:00"
+   "son_basari": "2026-12-08T20:11:58+03:00"
   }
  },
  "son_okuma": {
-  "zaman": "2026-12-08T19:59:21+03:00",
-  "yontem": "tarayici",
+  "zaman": "2026-12-08T20:11:57+03:00",
+  "yontem": "api",
   "en_yeni": [
    {
     "baslik": "İSTANBUL 4. KADEME Antrenör Kurs Duyurusu (Yüz Yüze)",
@@ -506,14 +506,6 @@
   ]
  },
  "istatistik": {
-  "2026-12-06T19|47670391366": [
-   29,
-   0
-  ],
-  "2026-12-06T19|47673465005": [
-   29,
-   0
-  ],
   "2026-12-06T20|47676493776": [
    29,
    0
@@ -908,6 +900,10 @@
   ],
   "2026-12-08T19|48106824007": [
    28,
+   0
+  ],
+  "2026-12-08T20|48113038877": [
+   11,
    0
   ]
  },
