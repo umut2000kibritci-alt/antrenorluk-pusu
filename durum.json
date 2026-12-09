@@ -469,29 +469,42 @@
    "link": "https://tvgfbf.gov.tr/duyurular/2026-hfa-kuresel-uye-tutundurma-retention-raporu-yonetici-ozeti",
    "kategori": "Haberler",
    "ilk": "2026-12-08T21:54:46+03:00"
+  },
+  "duyuru:960": {
+   "baslik": "BİLEK GÜREŞİ VİZE DUYURUSU",
+   "tarih": "2026-12-09 15:07",
+   "link": "https://tvgfbf.gov.tr/duyurular/bilek-guresi-vize-duyurusu",
+   "kategori": "Bilek Güreşi Duyuruları",
+   "ilk": "2026-12-09T15:12:31+03:00"
   }
  },
  "kaynaklar": {
   "duyurular": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-09T14:59:54+03:00"
+   "son_basari": "2026-12-09T15:12:31+03:00"
   },
   "etkinlikler": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-09T14:56:54+03:00"
+   "son_basari": "2026-12-09T15:12:31+03:00"
   },
   "seminerler": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-09T14:56:54+03:00"
+   "son_basari": "2026-12-09T15:12:31+03:00"
   }
  },
  "son_okuma": {
-  "zaman": "2026-12-09T14:59:54+03:00",
+  "zaman": "2026-12-09T15:12:31+03:00",
   "yontem": "api",
   "en_yeni": [
+   {
+    "baslik": "BİLEK GÜREŞİ VİZE DUYURUSU",
+    "tarih": "2026-12-09 15:07",
+    "link": "https://tvgfbf.gov.tr/duyurular/bilek-guresi-vize-duyurusu",
+    "kategori": "Bilek Güreşi Duyuruları"
+   },
    {
     "baslik": "İSTANBUL 4. KADEME Antrenör Kurs Duyurusu (Yüz Yüze)",
     "tarih": "2026-12-08 17:16",
@@ -503,24 +516,10 @@
     "tarih": "2026-12-08 17:11",
     "link": "https://tvgfbf.gov.tr/duyurular/istanbul-1-kademe-1grup2-grup-antrenor-kurs-duyurusu-yuz-yuze",
     "kategori": "Vücut Geliştirme Duyuruları"
-   },
-   {
-    "baslik": "2026 HFA Küresel Üye Tutundurma (Retention) Raporu: Yönetici Özeti",
-    "tarih": "2026-12-08 10:20",
-    "link": "https://tvgfbf.gov.tr/duyurular/2026-hfa-kuresel-uye-tutundurma-retention-raporu-yonetici-ozeti",
-    "kategori": "Haberler"
    }
   ]
  },
  "istatistik": {
-  "2026-12-07T14|47805789689": [
-   29,
-   0
-  ],
-  "2026-12-07T14|47810810718": [
-   28,
-   0
-  ],
   "2026-12-07T15|47815703357": [
    29,
    0
@@ -907,6 +906,10 @@
   ],
   "2026-12-09T14|48292106199": [
    29,
+   0
+  ],
+  "2026-12-09T15|48297203902": [
+   11,
    0
   ]
  },
