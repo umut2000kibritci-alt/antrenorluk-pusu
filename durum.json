@@ -476,29 +476,42 @@
    "link": "https://tvgfbf.gov.tr/duyurular/bilek-guresi-vize-duyurusu",
    "kategori": "Bilek Güreşi Duyuruları",
    "ilk": "2026-12-09T15:12:31+03:00"
+  },
+  "duyuru:961": {
+   "baslik": "SİVAS 1./2./3. KADEME Antrenör Kurs Duyurusu (Yüz Yüze)",
+   "tarih": "2026-12-14 11:04",
+   "link": "https://tvgfbf.gov.tr/duyurular/sivas-123-kademe-antrenor-kurs-duyurusu-yuz-yuze",
+   "kategori": "Vücut Geliştirme Duyuruları",
+   "ilk": "2026-12-14T11:08:55+03:00"
   }
  },
  "kaynaklar": {
   "duyurular": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-14T10:59:46+03:00"
+   "son_basari": "2026-12-14T11:08:56+03:00"
   },
   "etkinlikler": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-14T10:56:47+03:00"
+   "son_basari": "2026-12-14T11:06:55+03:00"
   },
   "seminerler": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-14T10:56:47+03:00"
+   "son_basari": "2026-12-14T11:06:56+03:00"
   }
  },
  "son_okuma": {
-  "zaman": "2026-12-14T10:59:46+03:00",
-  "yontem": "tarayici",
+  "zaman": "2026-12-14T11:08:56+03:00",
+  "yontem": "api",
   "en_yeni": [
+   {
+    "baslik": "SİVAS 1./2./3. KADEME Antrenör Kurs Duyurusu (Yüz Yüze)",
+    "tarih": "2026-12-14 11:04",
+    "link": "https://tvgfbf.gov.tr/duyurular/sivas-123-kademe-antrenor-kurs-duyurusu-yuz-yuze",
+    "kategori": "Vücut Geliştirme Duyuruları"
+   },
    {
     "baslik": "BİLEK GÜREŞİ VİZE DUYURUSU",
     "tarih": "2026-12-09 15:07",
@@ -510,24 +523,10 @@
     "tarih": "2026-12-08 17:16",
     "link": "https://tvgfbf.gov.tr/duyurular/istanbul-4-kademe-antrenor-kurs-duyurusu-yuz-yuze",
     "kategori": "Vücut Geliştirme Duyuruları"
-   },
-   {
-    "baslik": "İSTANBUL 1. KADEME (1.GRUP/2. GRUP) Antrenör Kurs Duyurusu (Yüz Yüze)",
-    "tarih": "2026-12-08 17:11",
-    "link": "https://tvgfbf.gov.tr/duyurular/istanbul-1-kademe-1grup2-grup-antrenor-kurs-duyurusu-yuz-yuze",
-    "kategori": "Vücut Geliştirme Duyuruları"
    }
   ]
  },
  "istatistik": {
-  "2026-12-12T10|48944631976": [
-   29,
-   0
-  ],
-  "2026-12-12T10|48947316427": [
-   29,
-   0
-  ],
   "2026-12-12T11|48949956859": [
    29,
    0
@@ -927,6 +926,10 @@
   "2026-12-14T10|49235835505": [
    28,
    1
+  ],
+  "2026-12-14T11|49240171414": [
+   8,
+   0
   ]
  },
  "son_rapor": "2026-12-14",
