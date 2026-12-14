@@ -482,22 +482,22 @@
   "duyurular": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-14T03:29:28+03:00"
+   "son_basari": "2026-12-14T03:41:49+03:00"
   },
   "etkinlikler": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-14T03:27:29+03:00"
+   "son_basari": "2026-12-14T03:41:49+03:00"
   },
   "seminerler": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-14T03:27:29+03:00"
+   "son_basari": "2026-12-14T03:41:49+03:00"
   }
  },
  "son_okuma": {
-  "zaman": "2026-12-14T03:29:28+03:00",
-  "yontem": "tarayici",
+  "zaman": "2026-12-14T03:41:49+03:00",
+  "yontem": "api",
   "en_yeni": [
    {
     "baslik": "BİLEK GÜREŞİ VİZE DUYURUSU",
@@ -923,6 +923,10 @@
   "2026-12-14T03|49182198632": [
    27,
    1
+  ],
+  "2026-12-14T03|49185486775": [
+   11,
+   0
   ]
  },
  "son_rapor": "2026-12-13",
