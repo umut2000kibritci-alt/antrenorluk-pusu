@@ -483,13 +483,20 @@
    "link": "https://tvgfbf.gov.tr/duyurular/sivas-123-kademe-antrenor-kurs-duyurusu-yuz-yuze",
    "kategori": "Vücut Geliştirme Duyuruları",
    "ilk": "2026-12-14T11:08:55+03:00"
+  },
+  "duyuru:962": {
+   "baslik": "BALIKESİR 1./2. KADEME Antrenör Kurs Duyurusu (Yüz Yüze)",
+   "tarih": "2026-12-14 11:08",
+   "link": "https://tvgfbf.gov.tr/duyurular/balikesir-12-kademe-antrenor-kurs-duyurusu-yuz-yuze",
+   "kategori": "Vücut Geliştirme Duyuruları",
+   "ilk": "2026-12-14T11:10:55+03:00"
   }
  },
  "kaynaklar": {
   "duyurular": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-14T11:08:56+03:00"
+   "son_basari": "2026-12-14T11:10:55+03:00"
   },
   "etkinlikler": {
    "kor": false,
@@ -503,9 +510,15 @@
   }
  },
  "son_okuma": {
-  "zaman": "2026-12-14T11:08:56+03:00",
+  "zaman": "2026-12-14T11:10:55+03:00",
   "yontem": "api",
   "en_yeni": [
+   {
+    "baslik": "BALIKESİR 1./2. KADEME Antrenör Kurs Duyurusu (Yüz Yüze)",
+    "tarih": "2026-12-14 11:08",
+    "link": "https://tvgfbf.gov.tr/duyurular/balikesir-12-kademe-antrenor-kurs-duyurusu-yuz-yuze",
+    "kategori": "Vücut Geliştirme Duyuruları"
+   },
    {
     "baslik": "SİVAS 1./2./3. KADEME Antrenör Kurs Duyurusu (Yüz Yüze)",
     "tarih": "2026-12-14 11:04",
@@ -517,12 +530,6 @@
     "tarih": "2026-12-09 15:07",
     "link": "https://tvgfbf.gov.tr/duyurular/bilek-guresi-vize-duyurusu",
     "kategori": "Bilek Güreşi Duyuruları"
-   },
-   {
-    "baslik": "İSTANBUL 4. KADEME Antrenör Kurs Duyurusu (Yüz Yüze)",
-    "tarih": "2026-12-08 17:16",
-    "link": "https://tvgfbf.gov.tr/duyurular/istanbul-4-kademe-antrenor-kurs-duyurusu-yuz-yuze",
-    "kategori": "Vücut Geliştirme Duyuruları"
    }
   ]
  },
@@ -928,7 +935,7 @@
    1
   ],
   "2026-12-14T11|49240171414": [
-   8,
+   10,
    0
   ]
  },
