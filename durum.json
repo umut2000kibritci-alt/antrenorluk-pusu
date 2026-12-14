@@ -503,9 +503,7 @@
   "duyurular": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-14T15:59:46+03:00",
-   "son_hata": "api: HTTP 403 | tarayıcı: HTTP 403",
-   "hata_baslangic": "2026-12-14T16:02:24+03:00"
+   "son_basari": "2026-12-14T16:03:22+03:00"
   },
   "etkinlikler": {
    "kor": false,
@@ -523,8 +521,8 @@
   }
  },
  "son_okuma": {
-  "zaman": "2026-12-14T15:59:46+03:00",
-  "yontem": "api",
+  "zaman": "2026-12-14T16:03:22+03:00",
+  "yontem": "tarayici",
   "en_yeni": [
    {
     "baslik": "ADAY HEKEMLİKLERİ İPTAL EDİLEN HAKEMLER LİSTESİ",
@@ -948,7 +946,7 @@
    0
   ],
   "2026-12-14T16|49292093604": [
-   0,
+   1,
    1
   ]
  },
