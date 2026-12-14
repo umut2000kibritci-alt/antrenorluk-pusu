@@ -490,29 +490,42 @@
    "link": "https://tvgfbf.gov.tr/duyurular/balikesir-12-kademe-antrenor-kurs-duyurusu-yuz-yuze",
    "kategori": "Vücut Geliştirme Duyuruları",
    "ilk": "2026-12-14T11:10:55+03:00"
+  },
+  "duyuru:963": {
+   "baslik": "ADAY HEKEMLİKLERİ İPTAL EDİLEN HAKEMLER LİSTESİ",
+   "tarih": "2026-12-14 13:51",
+   "link": "https://tvgfbf.gov.tr/duyurular/aday-hekemlikleri-iptal-edilen-hakemler-listesi",
+   "kategori": "Duyurular",
+   "ilk": "2026-12-14T13:57:50+03:00"
   }
  },
  "kaynaklar": {
   "duyurular": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-14T13:52:50+03:00"
+   "son_basari": "2026-12-14T13:57:51+03:00"
   },
   "etkinlikler": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-14T13:51:51+03:00"
+   "son_basari": "2026-12-14T13:56:50+03:00"
   },
   "seminerler": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-14T13:51:51+03:00"
+   "son_basari": "2026-12-14T13:56:51+03:00"
   }
  },
  "son_okuma": {
-  "zaman": "2026-12-14T13:52:50+03:00",
+  "zaman": "2026-12-14T13:57:51+03:00",
   "yontem": "api",
   "en_yeni": [
+   {
+    "baslik": "ADAY HEKEMLİKLERİ İPTAL EDİLEN HAKEMLER LİSTESİ",
+    "tarih": "2026-12-14 13:51",
+    "link": "https://tvgfbf.gov.tr/duyurular/aday-hekemlikleri-iptal-edilen-hakemler-listesi",
+    "kategori": "Duyurular"
+   },
    {
     "baslik": "BALIKESİR 1./2. KADEME Antrenör Kurs Duyurusu (Yüz Yüze)",
     "tarih": "2026-12-14 11:08",
@@ -524,12 +537,6 @@
     "tarih": "2026-12-14 11:04",
     "link": "https://tvgfbf.gov.tr/duyurular/sivas-123-kademe-antrenor-kurs-duyurusu-yuz-yuze",
     "kategori": "Vücut Geliştirme Duyuruları"
-   },
-   {
-    "baslik": "BİLEK GÜREŞİ VİZE DUYURUSU",
-    "tarih": "2026-12-09 15:07",
-    "link": "https://tvgfbf.gov.tr/duyurular/bilek-guresi-vize-duyurusu",
-    "kategori": "Bilek Güreşi Duyuruları"
    }
   ]
  },
@@ -939,7 +946,7 @@
    0
   ],
   "2026-12-14T13|49265683329": [
-   22,
+   27,
    0
   ]
  },
