@@ -503,22 +503,22 @@
   "duyurular": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-15T15:29:26+03:00"
+   "son_basari": "2026-12-15T15:41:55+03:00"
   },
   "etkinlikler": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-15T15:27:26+03:00"
+   "son_basari": "2026-12-15T15:41:56+03:00"
   },
   "seminerler": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-15T15:27:27+03:00"
+   "son_basari": "2026-12-15T15:41:56+03:00"
   }
  },
  "son_okuma": {
-  "zaman": "2026-12-15T15:29:26+03:00",
-  "yontem": "tarayici",
+  "zaman": "2026-12-15T15:41:55+03:00",
+  "yontem": "api",
   "en_yeni": [
    {
     "baslik": "ADAY HEKEMLİKLERİ İPTAL EDİLEN HAKEMLER LİSTESİ",
@@ -948,6 +948,10 @@
   "2026-12-15T15|49535143011": [
    27,
    1
+  ],
+  "2026-12-15T15|49540427340": [
+   11,
+   0
   ]
  },
  "son_rapor": "2026-12-15",
