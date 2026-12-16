@@ -517,27 +517,21 @@
   "duyurular": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-16T16:29:11+03:00",
-   "son_hata": "api: ConnectTimeout | tarayıcı: BrowserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1259/chrome-he",
-   "hata_baslangic": "2026-12-16T16:32:34+03:00"
+   "son_basari": "2026-12-16T16:36:14+03:00"
   },
   "etkinlikler": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-16T16:27:11+03:00",
-   "son_hata": "api: ConnectTimeout | tarayıcı: BrowserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1259/chrome-he",
-   "hata_baslangic": "2026-12-16T16:33:04+03:00"
+   "son_basari": "2026-12-16T16:36:14+03:00"
   },
   "seminerler": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-16T16:27:12+03:00",
-   "son_hata": "api: ConnectTimeout | tarayıcı: BrowserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1259/chrome-he",
-   "hata_baslangic": "2026-12-16T16:33:34+03:00"
+   "son_basari": "2026-12-16T16:36:14+03:00"
   }
  },
  "son_okuma": {
-  "zaman": "2026-12-16T16:29:11+03:00",
+  "zaman": "2026-12-16T16:36:14+03:00",
   "yontem": "api",
   "en_yeni": [
    {
@@ -972,6 +966,10 @@
   "2026-12-16T16|49808309560": [
    0,
    1
+  ],
+  "2026-12-16T16|49809191208": [
+   1,
+   0
   ]
  },
  "son_rapor": "2026-12-16",
