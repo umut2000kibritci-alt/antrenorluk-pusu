@@ -524,9 +524,7 @@
   "duyurular": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-17T00:38:20+03:00",
-   "son_hata": "api: HTTP 403 | tarayıcı: HTTP 403",
-   "hata_baslangic": "2026-12-17T00:39:21+03:00"
+   "son_basari": "2026-12-17T00:40:20+03:00"
   },
   "etkinlikler": {
    "kor": false,
@@ -540,8 +538,8 @@
   }
  },
  "son_okuma": {
-  "zaman": "2026-12-17T00:38:20+03:00",
-  "yontem": "api",
+  "zaman": "2026-12-17T00:40:20+03:00",
+  "yontem": "tarayici",
   "en_yeni": [
    {
     "baslik": "MANİSA BİLEK GÜREŞİ ADAY HAKEM KURSU",
@@ -973,7 +971,7 @@
    0
   ],
   "2026-12-17T00|49909728527": [
-   6,
+   7,
    2
   ]
  },
