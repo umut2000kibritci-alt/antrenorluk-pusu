@@ -511,29 +511,42 @@
    "link": "https://tvgfbf.gov.tr/duyurular/aday-hakemlerimizin-dikkatine-il-hakemligine-terfi-semineri",
    "kategori": "Duyurular",
    "ilk": "2026-12-16T11:17:15+03:00"
+  },
+  "duyuru:966": {
+   "baslik": "MANİSA BİLEK GÜREŞİ ADAY HAKEM KURSU",
+   "tarih": "2026-12-16 17:18",
+   "link": "https://tvgfbf.gov.tr/duyurular/manisa-bilek-guresi-aday-hakem-kursu",
+   "kategori": "Bilek Güreşi Duyuruları",
+   "ilk": "2026-12-16T17:23:01+03:00"
   }
  },
  "kaynaklar": {
   "duyurular": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-16T17:12:01+03:00"
+   "son_basari": "2026-12-16T17:23:02+03:00"
   },
   "etkinlikler": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-16T17:12:01+03:00"
+   "son_basari": "2026-12-16T17:22:02+03:00"
   },
   "seminerler": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-16T17:12:02+03:00"
+   "son_basari": "2026-12-16T17:22:02+03:00"
   }
  },
  "son_okuma": {
-  "zaman": "2026-12-16T17:12:01+03:00",
+  "zaman": "2026-12-16T17:23:02+03:00",
   "yontem": "api",
   "en_yeni": [
+   {
+    "baslik": "MANİSA BİLEK GÜREŞİ ADAY HAKEM KURSU",
+    "tarih": "2026-12-16 17:18",
+    "link": "https://tvgfbf.gov.tr/duyurular/manisa-bilek-guresi-aday-hakem-kursu",
+    "kategori": "Bilek Güreşi Duyuruları"
+   },
    {
     "baslik": "ADAY HAKEMLERİMİZİN DİKKATİNE: İL HAKEMLİĞİNE TERFİ SEMİNERİ",
     "tarih": "2026-12-16 11:16",
@@ -544,12 +557,6 @@
     "baslik": "2027 YILI BİLEK GÜREŞİ HAKEM VİZE SEMİNERİ DUYURUSU",
     "tarih": "2026-12-16 11:13",
     "link": "https://tvgfbf.gov.tr/duyurular/2027-yili-bilek-guresi-hakem-vize-semineri-duyurusu",
-    "kategori": "Duyurular"
-   },
-   {
-    "baslik": "ADAY HEKEMLİKLERİ İPTAL EDİLEN HAKEMLER LİSTESİ",
-    "tarih": "2026-12-14 13:51",
-    "link": "https://tvgfbf.gov.tr/duyurular/aday-hekemlikleri-iptal-edilen-hakemler-listesi",
     "kategori": "Duyurular"
    }
   ]
@@ -960,7 +967,7 @@
    0
   ],
   "2026-12-16T17|49814193808": [
-   11,
+   22,
    0
   ]
  },
