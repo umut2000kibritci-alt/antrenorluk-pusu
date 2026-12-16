@@ -517,22 +517,22 @@
   "duyurular": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-16T11:59:15+03:00"
+   "son_basari": "2026-12-16T12:12:06+03:00"
   },
   "etkinlikler": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-16T11:57:15+03:00"
+   "son_basari": "2026-12-16T12:12:06+03:00"
   },
   "seminerler": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-16T11:57:16+03:00"
+   "son_basari": "2026-12-16T12:12:06+03:00"
   }
  },
  "son_okuma": {
-  "zaman": "2026-12-16T11:59:15+03:00",
-  "yontem": "tarayici",
+  "zaman": "2026-12-16T12:12:06+03:00",
+  "yontem": "api",
   "en_yeni": [
    {
     "baslik": "ADAY HAKEMLERİMİZİN DİKKATİNE: İL HAKEMLİĞİNE TERFİ SEMİNERİ",
@@ -555,14 +555,6 @@
   ]
  },
  "istatistik": {
-  "2026-12-14T11|49240171414": [
-   29,
-   0
-  ],
-  "2026-12-14T11|49244820919": [
-   28,
-   0
-  ],
   "2026-12-14T12|49249742470": [
    29,
    0
@@ -966,6 +958,10 @@
   "2026-12-16T11|49754003817": [
    27,
    1
+  ],
+  "2026-12-16T12|49759149769": [
+   11,
+   0
   ]
  },
  "son_rapor": "2026-12-16",
