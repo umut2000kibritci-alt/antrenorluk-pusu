@@ -503,21 +503,21 @@
   "duyurular": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-16T08:41:42+03:00"
+   "son_basari": "2026-12-16T08:59:15+03:00"
   },
   "etkinlikler": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-16T08:41:42+03:00"
+   "son_basari": "2026-12-16T08:57:15+03:00"
   },
   "seminerler": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-16T08:41:42+03:00"
+   "son_basari": "2026-12-16T08:57:15+03:00"
   }
  },
  "son_okuma": {
-  "zaman": "2026-12-16T08:41:42+03:00",
+  "zaman": "2026-12-16T08:59:15+03:00",
   "yontem": "api",
   "en_yeni": [
    {
@@ -947,6 +947,10 @@
   ],
   "2026-12-16T08|49727027047": [
    11,
+   0
+  ],
+  "2026-12-16T08|49729824376": [
+   8,
    0
   ]
  },
