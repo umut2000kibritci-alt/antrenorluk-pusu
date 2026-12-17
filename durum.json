@@ -518,35 +518,48 @@
    "link": "https://tvgfbf.gov.tr/duyurular/manisa-bilek-guresi-aday-hakem-kursu",
    "kategori": "Bilek Güreşi Duyuruları",
    "ilk": "2026-12-16T17:23:01+03:00"
+  },
+  "duyuru:967": {
+   "baslik": "2027 Türkiye Bilek Güreşi Şampiyonası, Milli Takım Seçmeleri ve Masterler Türkiye Şampiyonası",
+   "tarih": "2026-12-17 20:16",
+   "link": "https://tvgfbf.gov.tr/duyurular/2027-turkiye-bilek-guresi-sampiyonasi-milli-takim-secmeleri-ve-masterler-turkiye-sampiyonasi",
+   "kategori": "Bilek Güreşi Duyuruları",
+   "ilk": "2026-12-17T20:18:57+03:00"
   }
  },
  "kaynaklar": {
   "duyurular": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-17T20:12:56+03:00",
+   "son_basari": "2026-12-17T20:18:57+03:00",
    "kor_baslangic": null,
    "son_kor_bildirim": null
   },
   "etkinlikler": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-17T20:11:57+03:00",
+   "son_basari": "2026-12-17T20:16:57+03:00",
    "kor_baslangic": null,
    "son_kor_bildirim": null
   },
   "seminerler": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-17T20:11:57+03:00",
+   "son_basari": "2026-12-17T20:16:57+03:00",
    "kor_baslangic": null,
    "son_kor_bildirim": null
   }
  },
  "son_okuma": {
-  "zaman": "2026-12-17T20:12:56+03:00",
+  "zaman": "2026-12-17T20:18:57+03:00",
   "yontem": "api",
   "en_yeni": [
+   {
+    "baslik": "2027 Türkiye Bilek Güreşi Şampiyonası, Milli Takım Seçmeleri ve Masterler Türkiye Şampiyonası",
+    "tarih": "2026-12-17 20:16",
+    "link": "https://tvgfbf.gov.tr/duyurular/2027-turkiye-bilek-guresi-sampiyonasi-milli-takim-secmeleri-ve-masterler-turkiye-sampiyonasi",
+    "kategori": "Bilek Güreşi Duyuruları"
+   },
    {
     "baslik": "MANİSA BİLEK GÜREŞİ ADAY HAKEM KURSU",
     "tarih": "2026-12-16 17:18",
@@ -557,12 +570,6 @@
     "baslik": "ADAY HAKEMLERİMİZİN DİKKATİNE: İL HAKEMLİĞİNE TERFİ SEMİNERİ",
     "tarih": "2026-12-16 11:16",
     "link": "https://tvgfbf.gov.tr/duyurular/aday-hakemlerimizin-dikkatine-il-hakemligine-terfi-semineri",
-    "kategori": "Duyurular"
-   },
-   {
-    "baslik": "2027 YILI BİLEK GÜREŞİ HAKEM VİZE SEMİNERİ DUYURUSU",
-    "tarih": "2026-12-16 11:13",
-    "link": "https://tvgfbf.gov.tr/duyurular/2027-yili-bilek-guresi-hakem-vize-semineri-duyurusu",
     "kategori": "Duyurular"
    }
   ]
@@ -1001,7 +1008,7 @@
    3
   ],
   "2026-12-17T20|50108219394": [
-   12,
+   18,
    0
   ]
  },
