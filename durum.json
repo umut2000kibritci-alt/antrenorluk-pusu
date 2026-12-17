@@ -524,24 +524,24 @@
   "duyurular": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-17T12:29:26+03:00",
+   "son_basari": "2026-12-17T12:41:49+03:00",
    "kor_baslangic": null,
    "son_kor_bildirim": null
   },
   "etkinlikler": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-17T12:27:26+03:00"
+   "son_basari": "2026-12-17T12:41:49+03:00"
   },
   "seminerler": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-17T12:27:26+03:00"
+   "son_basari": "2026-12-17T12:41:49+03:00"
   }
  },
  "son_okuma": {
-  "zaman": "2026-12-17T12:29:26+03:00",
-  "yontem": "tarayici",
+  "zaman": "2026-12-17T12:41:49+03:00",
+  "yontem": "api",
   "en_yeni": [
    {
     "baslik": "MANİSA BİLEK GÜREŞİ ADAY HAKEM KURSU",
@@ -991,6 +991,10 @@
   "2026-12-17T12|50015887490": [
    27,
    1
+  ],
+  "2026-12-17T12|50021211682": [
+   11,
+   0
   ]
  },
  "son_rapor": "2026-12-17",
