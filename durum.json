@@ -531,11 +531,9 @@
   "duyurular": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-18T11:59:15+03:00",
+   "son_basari": "2026-12-18T12:03:27+03:00",
    "kor_baslangic": null,
-   "son_kor_bildirim": null,
-   "son_hata": "api: HTTP 403 | tarayıcı: HTTP 403",
-   "hata_baslangic": "2026-12-18T12:02:28+03:00"
+   "son_kor_bildirim": null
   },
   "etkinlikler": {
    "kor": false,
@@ -557,8 +555,8 @@
   }
  },
  "son_okuma": {
-  "zaman": "2026-12-18T11:59:15+03:00",
-  "yontem": "api",
+  "zaman": "2026-12-18T12:03:27+03:00",
+  "yontem": "tarayici",
   "en_yeni": [
    {
     "baslik": "2027 Türkiye Bilek Güreşi Şampiyonası, Milli Takım Seçmeleri ve Masterler Türkiye Şampiyonası",
@@ -1030,7 +1028,7 @@
    0
   ],
   "2026-12-18T12|50262025633": [
-   0,
+   1,
    1
   ]
  },
