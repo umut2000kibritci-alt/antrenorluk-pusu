@@ -531,27 +531,27 @@
   "duyurular": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-18T07:59:51+03:00",
+   "son_basari": "2026-12-18T08:12:06+03:00",
    "kor_baslangic": null,
    "son_kor_bildirim": null
   },
   "etkinlikler": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-18T07:56:51+03:00",
+   "son_basari": "2026-12-18T08:12:06+03:00",
    "kor_baslangic": null,
    "son_kor_bildirim": null
   },
   "seminerler": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-18T07:56:52+03:00",
+   "son_basari": "2026-12-18T08:12:06+03:00",
    "kor_baslangic": null,
    "son_kor_bildirim": null
   }
  },
  "son_okuma": {
-  "zaman": "2026-12-18T07:59:51+03:00",
+  "zaman": "2026-12-18T08:12:06+03:00",
   "yontem": "api",
   "en_yeni": [
    {
@@ -575,14 +575,6 @@
   ]
  },
  "istatistik": {
-  "2026-12-16T07|49714719185": [
-   29,
-   0
-  ],
-  "2026-12-16T07|49718813129": [
-   29,
-   0
-  ],
   "2026-12-16T08|49722846114": [
    29,
    0
@@ -1021,6 +1013,10 @@
   ],
   "2026-12-18T07|50225199599": [
    29,
+   0
+  ],
+  "2026-12-18T08|50228925111": [
+   11,
    0
   ]
  },
