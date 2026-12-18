@@ -531,28 +531,28 @@
   "duyurular": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-18T15:59:52+03:00",
+   "son_basari": "2026-12-18T16:12:31+03:00",
    "kor_baslangic": null,
    "son_kor_bildirim": null
   },
   "etkinlikler": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-18T15:56:52+03:00",
+   "son_basari": "2026-12-18T16:12:32+03:00",
    "kor_baslangic": null,
    "son_kor_bildirim": null
   },
   "seminerler": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-18T15:56:52+03:00",
+   "son_basari": "2026-12-18T16:12:32+03:00",
    "kor_baslangic": null,
    "son_kor_bildirim": null
   }
  },
  "son_okuma": {
-  "zaman": "2026-12-18T15:59:52+03:00",
-  "yontem": "api",
+  "zaman": "2026-12-18T16:12:31+03:00",
+  "yontem": "tarayici",
   "en_yeni": [
    {
     "baslik": "2027 Türkiye Bilek Güreşi Şampiyonası, Milli Takım Seçmeleri ve Masterler Türkiye Şampiyonası",
@@ -575,14 +575,6 @@
   ]
  },
  "istatistik": {
-  "2026-12-16T15|49791644937": [
-   29,
-   0
-  ],
-  "2026-12-16T15|49797060983": [
-   29,
-   0
-  ],
   "2026-12-16T16|49802586416": [
    28,
    0
@@ -1037,6 +1029,10 @@
   ],
   "2026-12-18T15|50295683321": [
    29,
+   0
+  ],
+  "2026-12-18T16|50300519513": [
+   11,
    0
   ]
  },
