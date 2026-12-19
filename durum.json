@@ -536,11 +536,11 @@
  },
  "kaynaklar": {
   "duyurular": {
-   "kor": false,
+   "kor": true,
    "baz_alindi": true,
    "son_basari": "2026-12-19T08:29:53+03:00",
-   "kor_baslangic": null,
-   "son_kor_bildirim": null,
+   "kor_baslangic": "2026-12-19T08:33:47+03:00",
+   "son_kor_bildirim": "2026-12-19T08:50:40+03:00",
    "son_hata": "api: ConnectTimeout | tarayıcı: Page.goto: Timeout 60000ms exceeded.",
    "hata_baslangic": "2026-12-19T08:33:47+03:00"
   },
@@ -1051,6 +1051,10 @@
   "2026-12-19T08|50449209954": [
    0,
    1
+  ],
+  "2026-12-19T08|50450333579": [
+   0,
+   2
   ]
  },
  "son_rapor": "2026-12-18",
