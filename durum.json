@@ -538,34 +538,28 @@
   "duyurular": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-20T10:59:15+03:00",
+   "son_basari": "2026-12-20T11:14:19+03:00",
    "kor_baslangic": null,
-   "son_kor_bildirim": null,
-   "son_hata": "api: ConnectTimeout | tarayıcı: Page.goto: Timeout 60000ms exceeded.",
-   "hata_baslangic": "2026-12-20T11:03:54+03:00"
+   "son_kor_bildirim": null
   },
   "etkinlikler": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-20T10:57:16+03:00",
+   "son_basari": "2026-12-20T11:14:20+03:00",
    "kor_baslangic": null,
-   "son_kor_bildirim": null,
-   "son_hata": "api: ConnectTimeout | tarayıcı: Page.goto: Timeout 60000ms exceeded.",
-   "hata_baslangic": "2026-12-20T11:05:25+03:00"
+   "son_kor_bildirim": null
   },
   "seminerler": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-20T10:57:16+03:00",
+   "son_basari": "2026-12-20T11:14:20+03:00",
    "kor_baslangic": null,
-   "son_kor_bildirim": null,
-   "son_hata": "api: ConnectTimeout | tarayıcı: Page.goto: Timeout 60000ms exceeded.",
-   "hata_baslangic": "2026-12-20T11:06:55+03:00"
+   "son_kor_bildirim": null
   }
  },
  "son_okuma": {
-  "zaman": "2026-12-20T10:59:15+03:00",
-  "yontem": "tarayici",
+  "zaman": "2026-12-20T11:14:19+03:00",
+  "yontem": "api",
   "en_yeni": [
    {
     "baslik": "2027 Yılı Vücut Geliştirme Fitness Hakem Gelişim ve Vize Semineri",
@@ -1067,6 +1061,10 @@
   "2026-12-20T11|50599374117": [
    0,
    1
+  ],
+  "2026-12-20T11|50600515599": [
+   1,
+   0
   ]
  },
  "son_rapor": "2026-12-20",
