@@ -540,21 +540,27 @@
    "baz_alindi": true,
    "son_basari": "2026-12-20T10:59:15+03:00",
    "kor_baslangic": null,
-   "son_kor_bildirim": null
+   "son_kor_bildirim": null,
+   "son_hata": "api: ConnectTimeout | tarayıcı: Page.goto: Timeout 60000ms exceeded.",
+   "hata_baslangic": "2026-12-20T11:03:54+03:00"
   },
   "etkinlikler": {
    "kor": false,
    "baz_alindi": true,
    "son_basari": "2026-12-20T10:57:16+03:00",
    "kor_baslangic": null,
-   "son_kor_bildirim": null
+   "son_kor_bildirim": null,
+   "son_hata": "api: ConnectTimeout | tarayıcı: Page.goto: Timeout 60000ms exceeded.",
+   "hata_baslangic": "2026-12-20T11:05:25+03:00"
   },
   "seminerler": {
    "kor": false,
    "baz_alindi": true,
    "son_basari": "2026-12-20T10:57:16+03:00",
    "kor_baslangic": null,
-   "son_kor_bildirim": null
+   "son_kor_bildirim": null,
+   "son_hata": "api: ConnectTimeout | tarayıcı: Page.goto: Timeout 60000ms exceeded.",
+   "hata_baslangic": "2026-12-20T11:06:55+03:00"
   }
  },
  "son_okuma": {
@@ -582,14 +588,6 @@
   ]
  },
  "istatistik": {
-  "2026-12-18T10|50244575222": [
-   27,
-   1
-  ],
-  "2026-12-18T10|50248689386": [
-   29,
-   0
-  ],
   "2026-12-18T11|50252906520": [
    0,
    1
@@ -1064,6 +1062,10 @@
   ],
   "2026-12-20T10|50596740631": [
    27,
+   1
+  ],
+  "2026-12-20T11|50599374117": [
+   0,
    1
   ]
  },
