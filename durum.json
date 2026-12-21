@@ -538,11 +538,9 @@
   "duyurular": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-21T14:59:49+03:00",
+   "son_basari": "2026-12-21T15:02:59+03:00",
    "kor_baslangic": null,
-   "son_kor_bildirim": null,
-   "son_hata": "api: HTTP 403 | tarayıcı: HTTP 403",
-   "hata_baslangic": "2026-12-21T15:02:00+03:00"
+   "son_kor_bildirim": null
   },
   "etkinlikler": {
    "kor": false,
@@ -564,8 +562,8 @@
   }
  },
  "son_okuma": {
-  "zaman": "2026-12-21T14:59:49+03:00",
-  "yontem": "api",
+  "zaman": "2026-12-21T15:02:59+03:00",
+  "yontem": "tarayici",
   "en_yeni": [
    {
     "baslik": "2027 Yılı Vücut Geliştirme Fitness Hakem Gelişim ve Vize Semineri",
@@ -1069,7 +1067,7 @@
    0
   ],
   "2026-12-21T15|50795939485": [
-   0,
+   1,
    1
   ]
  },
