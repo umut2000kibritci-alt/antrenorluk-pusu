@@ -538,28 +538,28 @@
   "duyurular": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-22T11:59:46+03:00",
+   "son_basari": "2026-12-22T12:12:03+03:00",
    "kor_baslangic": null,
    "son_kor_bildirim": null
   },
   "etkinlikler": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-22T11:56:46+03:00",
+   "son_basari": "2026-12-22T12:12:03+03:00",
    "kor_baslangic": null,
    "son_kor_bildirim": null
   },
   "seminerler": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-22T11:56:46+03:00",
+   "son_basari": "2026-12-22T12:12:03+03:00",
    "kor_baslangic": null,
    "son_kor_bildirim": null
   }
  },
  "son_okuma": {
-  "zaman": "2026-12-22T11:59:46+03:00",
-  "yontem": "tarayici",
+  "zaman": "2026-12-22T12:12:03+03:00",
+  "yontem": "api",
   "en_yeni": [
    {
     "baslik": "2027 Yılı Vücut Geliştirme Fitness Hakem Gelişim ve Vize Semineri",
@@ -582,18 +582,6 @@
   ]
  },
  "istatistik": {
-  "2026-12-20T11|50599374117": [
-   0,
-   1
-  ],
-  "2026-12-20T11|50600515599": [
-   16,
-   0
-  ],
-  "2026-12-20T11|50602161184": [
-   29,
-   0
-  ],
   "2026-12-20T12|50604942234": [
    29,
    0
@@ -1077,6 +1065,10 @@
   "2026-12-22T11|51011293610": [
    28,
    1
+  ],
+  "2026-12-22T12|51016955151": [
+   11,
+   0
   ]
  },
  "son_rapor": "2026-12-22",
