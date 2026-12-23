@@ -10,7 +10,7 @@ permissions:
 
 concurrency:
   group: pusu
-  cancel-in-progress: true
+  cancel-in-progress: false  # tek okuma ~1 dk sürer; bildirim ile kayıt arasında yarıda kesilmesin
 
 jobs:
   pusu:
