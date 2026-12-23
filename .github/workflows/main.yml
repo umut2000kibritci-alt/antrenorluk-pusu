@@ -10,12 +10,12 @@ permissions:
 
 concurrency:
   group: pusu
-  cancel-in-progress: false  # tek okuma ~1 dk sürer; bildirim ile kayıt arasında yarıda kesilmesin
+  cancel-in-progress: false  # nöbet ~5 saat sürer; sıradaki çalışma kuyrukta bekleyip devralır
 
 jobs:
   pusu:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 345
     env:
       NTFY_KANAL: ${{ secrets.NTFY_KANAL }}   # zorunlu: Settings → Secrets and variables → Actions
       PYTHONUNBUFFERED: "1"
@@ -29,17 +29,19 @@ jobs:
       - name: Kütüphaneyi Yükle
         run: pip install --quiet requests
 
+      - name: Git Ayarı
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+
       - name: Pusu Kodunu Çalıştır
         run: python pusu.py
 
       - name: Hafızayı Kaydet
         if: always()
         run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add durum.json
-          git diff --staged --quiet && exit 0
-          git commit -q -m "Pusu durumu güncellendi"
+          git diff --staged --quiet || git commit -q -m "Pusu durumu güncellendi"
           for i in 1 2 3; do
             git push -q origin "HEAD:${GITHUB_REF_NAME}" && exit 0
             sleep 3
