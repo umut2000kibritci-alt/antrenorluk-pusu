@@ -538,7 +538,7 @@
   "duyurular": {
    "kor": false,
    "baz_alindi": true,
-   "son_basari": "2026-12-23T03:26:15+03:00",
+   "son_basari": "2026-12-23T03:29:15+03:00",
    "kor_baslangic": null,
    "son_kor_bildirim": null
   },
@@ -558,7 +558,7 @@
   }
  },
  "son_okuma": {
-  "zaman": "2026-12-23T03:26:15+03:00",
+  "zaman": "2026-12-23T03:29:15+03:00",
   "yontem": "api",
   "en_yeni": [
    {
@@ -1063,7 +1063,7 @@
    0
   ],
   "2026-12-23T03|51203580553": [
-   22,
+   25,
    0
   ]
  },
