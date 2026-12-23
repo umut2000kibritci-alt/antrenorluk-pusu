@@ -537,19 +537,19 @@
  "kaynaklar": {
   "duyurular": {
    "baz_alindi": true,
-   "son_basari": "2026-12-23T16:56:54+03:00"
+   "son_basari": "2026-12-23T16:57:55+03:00"
   },
   "etkinlikler": {
    "baz_alindi": true,
-   "son_basari": "2026-12-23T16:56:57+03:00"
+   "son_basari": "2026-12-23T16:57:57+03:00"
   },
   "seminerler": {
    "baz_alindi": true,
-   "son_basari": "2026-12-23T16:57:00+03:00"
+   "son_basari": "2026-12-23T16:58:00+03:00"
   }
  },
  "son_okuma": {
-  "zaman": "2026-12-23T16:56:54+03:00",
+  "zaman": "2026-12-23T16:57:55+03:00",
   "en_yeni": [
    {
     "baslik": "2027 Yılı Vücut Geliştirme Fitness Hakem Gelişim ve Vize Semineri",
@@ -574,6 +574,10 @@
  "okumalar": [
   [
    "2026-12-23T16:57:00+03:00",
+   true
+  ],
+  [
+   "2026-12-23T16:58:00+03:00",
    true
   ]
  ],
