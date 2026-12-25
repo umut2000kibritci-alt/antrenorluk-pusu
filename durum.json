@@ -544,19 +544,19 @@
  "kaynaklar": {
   "duyurular": {
    "baz_alindi": true,
-   "son_basari": "2026-12-25T17:18:52+03:00"
+   "son_basari": "2026-12-25T18:19:52+03:00"
   },
   "etkinlikler": {
    "baz_alindi": true,
-   "son_basari": "2026-12-25T17:18:54+03:00"
+   "son_basari": "2026-12-25T18:15:54+03:00"
   },
   "seminerler": {
    "baz_alindi": true,
-   "son_basari": "2026-12-25T17:18:57+03:00"
+   "son_basari": "2026-12-25T18:15:57+03:00"
   }
  },
  "son_okuma": {
-  "zaman": "2026-12-25T17:18:52+03:00",
+  "zaman": "2026-12-25T18:19:52+03:00",
   "en_yeni": [
    {
     "baslik": "EĞİTMEN EĞİTİCİSİ SINAVI DUYURUSU",
@@ -579,10 +579,6 @@
   ]
  },
  "okumalar": {
-  "2026-12-24T18": [
-   60,
-   0
-  ],
   "2026-12-24T19": [
    60,
    0
@@ -672,7 +668,11 @@
    0
   ],
   "2026-12-25T17": [
-   19,
+   60,
+   0
+  ],
+  "2026-12-25T18": [
+   20,
    0
   ]
  },
