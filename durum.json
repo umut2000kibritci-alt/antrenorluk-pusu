@@ -532,25 +532,38 @@
    "link": "https://tvgfbf.gov.tr/duyurular/2027-yili-vucut-gelistirme-fitness-hakem-gelisim-ve-vize-semineri",
    "kategori": "Duyurular",
    "ilk": "2026-12-18T19:57:49+03:00"
+  },
+  "duyuru:969": {
+   "baslik": "EĞİTMEN EĞİTİCİSİ SINAVI DUYURUSU",
+   "tarih": "2026-12-25 17:15",
+   "link": "https://tvgfbf.gov.tr/duyurular/egitmen-egiticisi-sinavi-duyurusu",
+   "kategori": "Duyurular",
+   "ilk": "2026-12-25T17:18:52+03:00"
   }
  },
  "kaynaklar": {
   "duyurular": {
    "baz_alindi": true,
-   "son_basari": "2026-12-25T17:11:51+03:00"
+   "son_basari": "2026-12-25T17:18:52+03:00"
   },
   "etkinlikler": {
    "baz_alindi": true,
-   "son_basari": "2026-12-25T17:06:54+03:00"
+   "son_basari": "2026-12-25T17:18:54+03:00"
   },
   "seminerler": {
    "baz_alindi": true,
-   "son_basari": "2026-12-25T17:06:57+03:00"
+   "son_basari": "2026-12-25T17:18:57+03:00"
   }
  },
  "son_okuma": {
-  "zaman": "2026-12-25T17:11:51+03:00",
+  "zaman": "2026-12-25T17:18:52+03:00",
   "en_yeni": [
+   {
+    "baslik": "EĞİTMEN EĞİTİCİSİ SINAVI DUYURUSU",
+    "tarih": "2026-12-25 17:15",
+    "link": "https://tvgfbf.gov.tr/duyurular/egitmen-egiticisi-sinavi-duyurusu",
+    "kategori": "Duyurular"
+   },
    {
     "baslik": "2027 Yılı Vücut Geliştirme Fitness Hakem Gelişim ve Vize Semineri",
     "tarih": "2026-12-18 19:54",
@@ -561,12 +574,6 @@
     "baslik": "2027 Türkiye Bilek Güreşi Şampiyonası, Milli Takım Seçmeleri ve Masterler Türkiye Şampiyonası",
     "tarih": "2026-12-17 20:16",
     "link": "https://tvgfbf.gov.tr/duyurular/2027-turkiye-bilek-guresi-sampiyonasi-milli-takim-secmeleri-ve-masterler-turkiye-sampiyonasi",
-    "kategori": "Bilek Güreşi Duyuruları"
-   },
-   {
-    "baslik": "MANİSA BİLEK GÜREŞİ ADAY HAKEM KURSU",
-    "tarih": "2026-12-16 17:18",
-    "link": "https://tvgfbf.gov.tr/duyurular/manisa-bilek-guresi-aday-hakem-kursu",
     "kategori": "Bilek Güreşi Duyuruları"
    }
   ]
@@ -665,7 +672,7 @@
    0
   ],
   "2026-12-25T17": [
-   12,
+   19,
    0
   ]
  },
