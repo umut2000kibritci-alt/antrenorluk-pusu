@@ -552,36 +552,43 @@
    "tarih": "2026-12-28 16:34",
    "link": "https://tvgfbf.gov.tr/duyurular/turkiye-vucut-gelistirme-fitness-ve-bilek-guresi-federasyonu-sporcu-lisans-vize-ve-transfer-talimati",
    "kategori": "Duyurular",
-   "ilk": "2026-12-28T16:37:04+03:00"
+   "ilk": "2026-12-28T16:48:22+03:00"
+  },
+  "duyuru:972": {
+   "baslik": "Lisans, Vize ve Kafile Duyurusu",
+   "tarih": "2026-12-28 15:51",
+   "link": "https://tvgfbf.gov.tr/duyurular/lisans-vize-ve-kafile-duyurusu",
+   "kategori": "Duyurular",
+   "ilk": "2026-12-28T16:53:22+03:00"
   }
  },
  "kaynaklar": {
   "duyurular": {
    "baz_alindi": true,
-   "son_basari": "2026-12-28T16:48:04+03:00"
+   "son_basari": "2026-12-28T16:53:22+03:00"
   },
   "etkinlikler": {
    "baz_alindi": true,
-   "son_basari": "2026-12-28T16:43:07+03:00"
+   "son_basari": "2026-12-28T16:48:25+03:00"
   },
   "seminerler": {
    "baz_alindi": true,
-   "son_basari": "2026-12-28T16:43:10+03:00"
+   "son_basari": "2026-12-28T16:48:27+03:00"
   }
  },
  "son_okuma": {
-  "zaman": "2026-12-28T16:48:04+03:00",
+  "zaman": "2026-12-28T16:53:22+03:00",
   "en_yeni": [
-   {
-    "baslik": "TÜRKİYE VÜCUT GELİŞTİRME FİTNESS VE BİLEK GÜREŞİ FEDERASYONU SPORCU LİSANS, VİZE VE TRANSFER TALİMATI",
-    "tarih": "2026-12-28 16:34",
-    "link": "https://tvgfbf.gov.tr/duyurular/turkiye-vucut-gelistirme-fitness-ve-bilek-guresi-federasyonu-sporcu-lisans-vize-ve-transfer-talimati",
-    "kategori": "Duyurular"
-   },
    {
     "baslik": "VÜCUT GELİŞTİRME-FİTNESS VE BİLEK GÜREŞİ SPORCULARININ DİKKATİNE",
     "tarih": "2026-12-28 16:09",
     "link": "https://tvgfbf.gov.tr/duyurular/vucut-gelistirme-fitness-ve-bilek-guresi-sporcularinin-dikkatine",
+    "kategori": "Duyurular"
+   },
+   {
+    "baslik": "Lisans, Vize ve Kafile Duyurusu",
+    "tarih": "2026-12-28 15:51",
+    "link": "https://tvgfbf.gov.tr/duyurular/lisans-vize-ve-kafile-duyurusu",
     "kategori": "Duyurular"
    },
    {
@@ -686,7 +693,7 @@
    0
   ],
   "2026-12-28T16": [
-   49,
+   18,
    0
   ]
  },
