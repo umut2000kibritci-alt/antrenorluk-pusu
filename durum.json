@@ -565,19 +565,19 @@
  "kaynaklar": {
   "duyurular": {
    "baz_alindi": true,
-   "son_basari": "2026-12-28T17:54:22+03:00"
+   "son_basari": "2026-12-28T18:55:22+03:00"
   },
   "etkinlikler": {
    "baz_alindi": true,
-   "son_basari": "2026-12-28T17:54:24+03:00"
+   "son_basari": "2026-12-28T18:54:24+03:00"
   },
   "seminerler": {
    "baz_alindi": true,
-   "son_basari": "2026-12-28T17:54:27+03:00"
+   "son_basari": "2026-12-28T18:54:27+03:00"
   }
  },
  "son_okuma": {
-  "zaman": "2026-12-28T17:54:22+03:00",
+  "zaman": "2026-12-28T18:55:22+03:00",
   "en_yeni": [
    {
     "baslik": "VÜCUT GELİŞTİRME-FİTNESS VE BİLEK GÜREŞİ SPORCULARININ DİKKATİNE",
@@ -600,10 +600,6 @@
   ]
  },
  "okumalar": {
-  "2026-12-27T18": [
-   8,
-   0
-  ],
   "2026-12-27T19": [
    34,
    0
@@ -693,7 +689,11 @@
    0
   ],
   "2026-12-28T17": [
-   55,
+   60,
+   0
+  ],
+  "2026-12-28T18": [
+   56,
    0
   ]
  },
