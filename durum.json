@@ -558,19 +558,19 @@
  "kaynaklar": {
   "duyurular": {
    "baz_alindi": true,
-   "son_basari": "2026-12-28T16:37:04+03:00"
+   "son_basari": "2026-12-28T16:48:04+03:00"
   },
   "etkinlikler": {
    "baz_alindi": true,
-   "son_basari": "2026-12-28T16:32:07+03:00"
+   "son_basari": "2026-12-28T16:43:07+03:00"
   },
   "seminerler": {
    "baz_alindi": true,
-   "son_basari": "2026-12-28T16:32:10+03:00"
+   "son_basari": "2026-12-28T16:43:10+03:00"
   }
  },
  "son_okuma": {
-  "zaman": "2026-12-28T16:37:04+03:00",
+  "zaman": "2026-12-28T16:48:04+03:00",
   "en_yeni": [
    {
     "baslik": "TÜRKİYE VÜCUT GELİŞTİRME FİTNESS VE BİLEK GÜREŞİ FEDERASYONU SPORCU LİSANS, VİZE VE TRANSFER TALİMATI",
@@ -686,7 +686,7 @@
    0
   ],
   "2026-12-28T16": [
-   38,
+   49,
    0
   ]
  },
