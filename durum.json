@@ -539,25 +539,38 @@
    "link": "https://tvgfbf.gov.tr/duyurular/egitmen-egiticisi-sinavi-duyurusu",
    "kategori": "Duyurular",
    "ilk": "2026-12-25T17:18:52+03:00"
+  },
+  "duyuru:970": {
+   "baslik": "VÜCUT GELİŞTİRME-FİTNESS VE BİLEK GÜREŞİ SPORCULARININ DİKKATİNE",
+   "tarih": "2026-12-28 16:09",
+   "link": "https://tvgfbf.gov.tr/duyurular/vucut-gelistirme-fitness-ve-bilek-guresi-sporcularinin-dikkatine",
+   "kategori": "Duyurular",
+   "ilk": "2026-12-28T16:11:04+03:00"
   }
  },
  "kaynaklar": {
   "duyurular": {
    "baz_alindi": true,
-   "son_basari": "2026-12-28T15:31:04+03:00"
+   "son_basari": "2026-12-28T16:11:05+03:00"
   },
   "etkinlikler": {
    "baz_alindi": true,
-   "son_basari": "2026-12-28T15:29:07+03:00"
+   "son_basari": "2026-12-28T16:09:07+03:00"
   },
   "seminerler": {
    "baz_alindi": true,
-   "son_basari": "2026-12-28T15:29:10+03:00"
+   "son_basari": "2026-12-28T16:09:10+03:00"
   }
  },
  "son_okuma": {
-  "zaman": "2026-12-28T15:31:04+03:00",
+  "zaman": "2026-12-28T16:11:05+03:00",
   "en_yeni": [
+   {
+    "baslik": "VÜCUT GELİŞTİRME-FİTNESS VE BİLEK GÜREŞİ SPORCULARININ DİKKATİNE",
+    "tarih": "2026-12-28 16:09",
+    "link": "https://tvgfbf.gov.tr/duyurular/vucut-gelistirme-fitness-ve-bilek-guresi-sporcularinin-dikkatine",
+    "kategori": "Duyurular"
+   },
    {
     "baslik": "EĞİTMEN EĞİTİCİSİ SINAVI DUYURUSU",
     "tarih": "2026-12-25 17:15",
@@ -569,20 +582,10 @@
     "tarih": "2026-12-18 19:54",
     "link": "https://tvgfbf.gov.tr/duyurular/2027-yili-vucut-gelistirme-fitness-hakem-gelisim-ve-vize-semineri",
     "kategori": "Duyurular"
-   },
-   {
-    "baslik": "2027 Türkiye Bilek Güreşi Şampiyonası, Milli Takım Seçmeleri ve Masterler Türkiye Şampiyonası",
-    "tarih": "2026-12-17 20:16",
-    "link": "https://tvgfbf.gov.tr/duyurular/2027-turkiye-bilek-guresi-sampiyonasi-milli-takim-secmeleri-ve-masterler-turkiye-sampiyonasi",
-    "kategori": "Bilek Güreşi Duyuruları"
    }
   ]
  },
  "okumalar": {
-  "2026-12-27T16": [
-   60,
-   0
-  ],
   "2026-12-27T17": [
    60,
    0
@@ -672,7 +675,11 @@
    0
   ],
   "2026-12-28T15": [
-   32,
+   60,
+   0
+  ],
+  "2026-12-28T16": [
+   12,
    0
   ]
  },
