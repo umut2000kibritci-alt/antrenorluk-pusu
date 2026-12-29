@@ -111,52 +111,60 @@
    "tarih": "2026-11-13 17:18",
    "link": "https://tvgfbf.gov.tr/duyurular/kayseri-12-kademe-antrenor-kurs-duyurusu-yuz-yuze",
    "kategori": "Vücut Geliştirme Duyuruları",
-   "ilk": "2026-11-13T17:21:01+03:00"
+   "ilk": "2026-11-13T17:21:01+03:00",
+   "son_basvuru": "23.11.2026",
+   "bulten": "https://drive.google.com/file/d/173p82FnTckFOu-ye9In-ptZ5zH6NO0HL/view?usp=sharing"
   },
   "duyuru:944": {
    "baslik": "YALOVA 1./2. KADEME Antrenör Kurs Duyurusu (Yüz Yüze)",
    "tarih": "2026-11-25 17:20",
    "link": "https://tvgfbf.gov.tr/duyurular/yalova-12-kademe-antrenor-kurs-duyurusu-yuz-yuze",
    "kategori": "Vücut Geliştirme Duyuruları",
-   "ilk": "2026-11-25T17:27:25+03:00"
+   "ilk": "2026-11-25T17:27:25+03:00",
+   "son_basvuru": "03.12.2026",
+   "bulten": "https://drive.google.com/file/d/1B38D3JlfgcKw7a3UVg0lgu-vmo7-KWhI/view?usp=sharing"
   },
   "duyuru:945": {
    "baslik": "ANKARA 1./2./3. KADEME Antrenör Kurs Duyurusu (Yüz Yüze)",
    "tarih": "2026-11-25 17:28",
    "link": "https://tvgfbf.gov.tr/duyurular/ankara-123-kademe-antrenor-kurs-duyurusu-yuz-yuze",
    "kategori": "Vücut Geliştirme Duyuruları",
-   "ilk": "2026-11-25T17:33:42+03:00"
+   "ilk": "2026-11-25T17:33:42+03:00",
+   "son_basvuru": "03.12.2026",
+   "bulten": "https://drive.google.com/file/d/12B8ikPifMyga-Fd1XP4th2sW2vtPg1Kt/view?usp=sharing"
   },
   "duyuru:947": {
    "baslik": "GAZİANTEP 1./2. KADEME Antrenör Kurs Duyurusu (Yüz Yüze)",
    "tarih": "2026-11-27 14:24",
    "link": "https://tvgfbf.gov.tr/duyurular/gaziantep-12-kademe-antrenor-kurs-duyurusu-yuz-yuze",
    "kategori": "Vücut Geliştirme Duyuruları",
-   "ilk": "2026-11-27T14:30:07+03:00"
+   "ilk": "2026-11-27T14:30:07+03:00",
+   "son_basvuru": "04.12.2026",
+   "bulten": "https://drive.google.com/file/d/1kWg7YRAPIjTCkClYJpf8MkK-TQ0C4gyN/view?usp=sharing"
   },
   "duyuru:961": {
    "baslik": "SİVAS 1./2./3. KADEME Antrenör Kurs Duyurusu (Yüz Yüze)",
    "tarih": "2026-12-14 11:04",
    "link": "https://tvgfbf.gov.tr/duyurular/sivas-123-kademe-antrenor-kurs-duyurusu-yuz-yuze",
    "kategori": "Vücut Geliştirme Duyuruları",
-   "ilk": "2026-12-14T11:08:55+03:00"
+   "ilk": "2026-12-14T11:08:55+03:00",
+   "son_basvuru": "23.12.2026",
+   "bulten": "https://drive.google.com/file/d/1Ux0mkxZRPLN2SKQL7MZef2Uf8zTdid-o/view?usp=sharing"
   },
   "duyuru:962": {
    "baslik": "BALIKESİR 1./2. KADEME Antrenör Kurs Duyurusu (Yüz Yüze)",
    "tarih": "2026-12-14 11:08",
    "link": "https://tvgfbf.gov.tr/duyurular/balikesir-12-kademe-antrenor-kurs-duyurusu-yuz-yuze",
    "kategori": "Vücut Geliştirme Duyuruları",
-   "ilk": "2026-12-14T11:10:55+03:00"
+   "ilk": "2026-12-14T11:10:55+03:00",
+   "son_basvuru": "17.12.2026",
+   "bulten": "https://drive.google.com/file/d/1NUJeHii2aaRyJwg60Wom8szku1VPSqc9/view?usp=sharing"
   }
  },
  "baz_alindi": true,
- "son_basari": "2026-12-29T20:55:00+03:00",
+ "son_basari": "2026-12-29T22:30:59+03:00",
  "son_ilan": "2026-12-29T20:56:09+03:00",
  "okumalar": {
-  "2026-12-28T22": [
-   52,
-   0
-  ],
   "2026-12-28T23": [
    60,
    0
@@ -246,15 +254,14 @@
    3
   ],
   "2026-12-29T21": [
-   0,
+   30,
    5
+  ],
+  "2026-12-29T22": [
+   31,
+   0
   ]
  },
- "sorunlar": {
-  "okuma": {
-   "bas": "2026-12-29T20:57:29+03:00",
-   "sebep": "site okunamıyor: siteye bağlanılamadı (ConnectTimeout)"
-  }
- },
+ "sorunlar": {},
  "alarm": null
 }
