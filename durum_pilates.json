@@ -1,0 +1,624 @@
+{
+ "surum": 5,
+ "gorulen": {
+  "kurs:2-kademe-temel-egitmenlik-kursu-197": {
+   "baslik": "2.Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Antalya",
+   "tarih": "21.12.2026",
+   "bitis": "26.12.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-197/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-196": {
+   "baslik": "2.Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Antalya",
+   "tarih": "07.12.2026",
+   "bitis": "12.12.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-196/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-195": {
+   "baslik": "2.Kademe Temel Eğitmenlik Kursu",
+   "sehir": "İzmir",
+   "tarih": "23.11.2026",
+   "bitis": "28.11.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-195/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-194": {
+   "baslik": "2.Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Mersin",
+   "tarih": "16.11.2026",
+   "bitis": "21.11.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-194/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-193": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Antalya",
+   "tarih": "16.11.2026",
+   "bitis": "21.11.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-193/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-192": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "İstanbul",
+   "tarih": "16.11.2026",
+   "bitis": "21.11.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-192/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-190": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Ankara",
+   "tarih": "09.11.2026",
+   "bitis": "14.11.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-190/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-191": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Sakarya",
+   "tarih": "09.11.2026",
+   "bitis": "14.11.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-191/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-189": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "İzmir",
+   "tarih": "09.11.2026",
+   "bitis": "14.11.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-189/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:1-kademe-yardimci-egitmenlik-kursu-474": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Antalya",
+   "tarih": "02.11.2026",
+   "bitis": "07.11.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/1-kademe-yardimci-egitmenlik-kursu-474/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-187": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Bolu",
+   "tarih": "02.11.2026",
+   "bitis": "07.11.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-187/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-186": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Ankara",
+   "tarih": "26.10.2026",
+   "bitis": "31.10.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-186/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-185": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "İstanbul",
+   "tarih": "19.10.2026",
+   "bitis": "24.10.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-185/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-183": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Antalya",
+   "tarih": "12.10.2026",
+   "bitis": "17.10.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-183/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-181": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Kocaeli",
+   "tarih": "12.10.2026",
+   "bitis": "17.10.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-181/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-182": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "İzmir",
+   "tarih": "12.10.2026",
+   "bitis": "17.10.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-182/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-179": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Balıkesir",
+   "tarih": "05.10.2026",
+   "bitis": "10.10.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-179/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-177": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Ankara",
+   "tarih": "28.09.2026",
+   "bitis": "03.10.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-177/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-178": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "İzmir",
+   "tarih": "28.09.2026",
+   "bitis": "03.10.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-178/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-180": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Ankara",
+   "tarih": "05.10.2026",
+   "bitis": "10.10.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-180/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-175": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Bolu",
+   "tarih": "21.09.2026",
+   "bitis": "26.09.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-175/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-176": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "İzmir",
+   "tarih": "21.09.2026",
+   "bitis": "26.09.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-176/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-174": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Antalya",
+   "tarih": "21.09.2026",
+   "bitis": "26.09.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-174/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-172": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "İstanbul",
+   "tarih": "14.09.2026",
+   "bitis": "19.09.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-172/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-171": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Eskişehir",
+   "tarih": "14.09.2026",
+   "bitis": "19.09.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-171/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-169": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Antalya",
+   "tarih": "07.09.2026",
+   "bitis": "12.09.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-169/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-170": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "İzmir",
+   "tarih": "07.09.2026",
+   "bitis": "12.09.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-170/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-167": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Bursa",
+   "tarih": "31.08.2026",
+   "bitis": "05.09.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-167/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-168": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Ankara",
+   "tarih": "31.08.2026",
+   "bitis": "05.09.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-168/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-166": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "İstanbul",
+   "tarih": "24.08.2026",
+   "bitis": "29.08.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-166/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-165": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Antalya",
+   "tarih": "17.08.2026",
+   "bitis": "22.08.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-165/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-163": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Ankara",
+   "tarih": "10.08.2026",
+   "bitis": "15.08.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-163/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-164": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "İzmir",
+   "tarih": "10.08.2026",
+   "bitis": "15.08.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-164/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-162": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Antalya",
+   "tarih": "03.08.2026",
+   "bitis": "08.08.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-162/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-161": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "İzmir",
+   "tarih": "03.08.2026",
+   "bitis": "08.08.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-161/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-157": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Antalya",
+   "tarih": "20.07.2026",
+   "bitis": "25.07.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-157/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-160": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Ankara",
+   "tarih": "27.07.2026",
+   "bitis": "01.08.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-160/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-159": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "İstanbul",
+   "tarih": "27.07.2026",
+   "bitis": "01.08.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-159/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-158": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Samsun",
+   "tarih": "20.07.2026",
+   "bitis": "25.07.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-158/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-155": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Bolu",
+   "tarih": "13.07.2026",
+   "bitis": "18.07.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-155/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-156": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "İstanbul",
+   "tarih": "13.07.2026",
+   "bitis": "18.07.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-156/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-154": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Antalya",
+   "tarih": "06.07.2026",
+   "bitis": "11.07.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-154/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-152": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Eskişehir",
+   "tarih": "06.07.2026",
+   "bitis": "11.07.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-152/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-153": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "İzmir",
+   "tarih": "06.07.2026",
+   "bitis": "11.07.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-153/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-151": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Bolu",
+   "tarih": "29.06.2026",
+   "bitis": "04.07.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-151/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-148": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Muğla",
+   "tarih": "22.06.2026",
+   "bitis": "27.06.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-148/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-149": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Ankara",
+   "tarih": "22.06.2026",
+   "bitis": "27.06.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-149/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-146": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "İstanbul",
+   "tarih": "15.06.2026",
+   "bitis": "20.06.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-146/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-145": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "İstanbul",
+   "tarih": "08.06.2026",
+   "bitis": "13.06.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-145/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-144": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Ankara",
+   "tarih": "08.06.2026",
+   "bitis": "13.06.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-144/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-142": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Antalya",
+   "tarih": "18.05.2026",
+   "bitis": "23.05.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-142/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:1-kademe-yardimci-egitmenlik-kursu-387": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "İstanbul",
+   "tarih": "11.05.2026",
+   "bitis": "16.05.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/1-kademe-yardimci-egitmenlik-kursu-387/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-140": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "İzmir",
+   "tarih": "11.05.2026",
+   "bitis": "16.05.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-140/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-141": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Ankara",
+   "tarih": "11.05.2026",
+   "bitis": "16.05.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-141/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:24613": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Antalya",
+   "tarih": "04.05.2026",
+   "bitis": "09.05.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/24613/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-138": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Şanlıurfa",
+   "tarih": "04.05.2026",
+   "bitis": "09.05.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-138/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-136": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "İzmir",
+   "tarih": "27.04.2026",
+   "bitis": "02.05.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-136/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-135": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Ankara",
+   "tarih": "20.04.2026",
+   "bitis": "25.04.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-135/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-134": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Konya",
+   "tarih": "20.04.2026",
+   "bitis": "25.04.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-134/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:24357": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Antalya",
+   "tarih": "20.04.2026",
+   "bitis": "25.04.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/24357/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-133": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "İstanbul",
+   "tarih": "13.04.2026",
+   "bitis": "18.04.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-133/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-132": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Adana",
+   "tarih": "13.04.2026",
+   "bitis": "18.04.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-132/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-131": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "İstanbul",
+   "tarih": "06.04.2026",
+   "bitis": "11.04.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-131/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-antrenorluk-kursu-48": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Mersin",
+   "tarih": "06.04.2026",
+   "bitis": "11.04.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-antrenorluk-kursu-48/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-129": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Bolu",
+   "tarih": "23.03.2026",
+   "bitis": "28.03.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-129/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-128": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Ankara",
+   "tarih": "23.03.2026",
+   "bitis": "28.03.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-128/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-130": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "İzmir",
+   "tarih": "23.03.2026",
+   "bitis": "28.03.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-130/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-127": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Ankara",
+   "tarih": "09.03.2026",
+   "bitis": "14.03.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-127/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-125": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "İstanbul",
+   "tarih": "02.03.2026",
+   "bitis": "07.03.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-125/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-124": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "İzmir",
+   "tarih": "02.03.2026",
+   "bitis": "07.03.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-124/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-122": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Ankara",
+   "tarih": "23.02.2026",
+   "bitis": "28.02.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-122/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-121": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "İstanbul",
+   "tarih": "16.02.2026",
+   "bitis": "21.02.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-121/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-119": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Antalya",
+   "tarih": "09.02.2026",
+   "bitis": "14.02.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-119/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-117": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Antalya",
+   "tarih": "02.02.2026",
+   "bitis": "07.02.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-117/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:1-kademe-yardimci-egitmenlik-kursu-341": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "İzmir",
+   "tarih": "02.02.2026",
+   "bitis": "07.02.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/1-kademe-yardimci-egitmenlik-kursu-341/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  },
+  "kurs:2-kademe-temel-egitmenlik-kursu-118": {
+   "baslik": "2. Kademe Temel Eğitmenlik Kursu",
+   "sehir": "Ankara",
+   "tarih": "02.02.2026",
+   "bitis": "07.02.2026",
+   "link": "https://www.tcf.gov.tr/faaliyetler/2-kademe-temel-egitmenlik-kursu-118/",
+   "ilk": "2026-12-29T20:55:53+03:00"
+  }
+ },
+ "baz_alindi": true,
+ "son_basari": "2026-12-29T20:55:53+03:00",
+ "son_ilan": "2026-12-29T20:55:52+03:00",
+ "okumalar": {
+  "2026-12-29T20": [
+   1,
+   0
+  ]
+ },
+ "sorunlar": {},
+ "alarm": null
+}
