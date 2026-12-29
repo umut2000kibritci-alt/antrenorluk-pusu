@@ -1,20 +1,6 @@
 {
- "surum": 4,
+ "surum": 5,
  "gorulen": {
-  "duyuru:934": {
-   "baslik": "2026 DÜNYA BİLEK GÜREŞİ ŞAMPİYONASI’NDA TÜRKİYE’DEN TARİHÎ BAŞARI: 78 MADALYA VE DÜNYA ÜÇÜNCÜLÜĞÜ!",
-   "tarih": "2026-11-06 21:34",
-   "link": "https://tvgfbf.gov.tr/duyurular/2026-dunya-bilek-guresi-sampiyonasinda-turkiyeden-tarihi-basari-78-madalya-ve-dunya-ucunculugu",
-   "kategori": "Duyurular",
-   "ilk": "2026-11-09T02:48:47+03:00"
-  },
-  "duyuru:933": {
-   "baslik": "ANKARA 1. KADEME (1.GRUP/2. GRUP) Antrenör Kurs Duyurusu (Yüz Yüze)",
-   "tarih": "2026-11-05 17:17",
-   "link": "https://tvgfbf.gov.tr/duyurular/ankara-1-kademe-1grup2-grup-antrenor-kurs-duyurusu-yuz-yuze",
-   "kategori": "Duyurular",
-   "ilk": "2026-11-09T02:48:47+03:00"
-  },
   "duyuru:932": {
    "baslik": "ANKARA 2. KADEME Antrenör Kurs Duyurusu (Yüz Yüze)",
    "tarih": "2026-11-05 17:14",
@@ -29,59 +15,10 @@
    "kategori": "Duyurular",
    "ilk": "2026-11-09T02:48:47+03:00"
   },
-  "duyuru:930": {
-   "baslik": "YALOVA 1. KADEME Antrenör Kurs Duyurusu (Yüz Yüze)",
-   "tarih": "2026-11-04 16:51",
-   "link": "https://tvgfbf.gov.tr/duyurular/yalova-1-kademe-antrenor-kurs-duyurusu-yuz-yuze",
-   "kategori": "Duyurular",
-   "ilk": "2026-11-09T02:48:47+03:00"
-  },
-  "duyuru:928": {
-   "baslik": "7. Olağan Mali Genel Kurul Denetleme Kurulu Raporları, Faaliyet Programları , Taslak Bütçeler",
-   "tarih": "2026-10-28 20:14",
-   "link": "https://tvgfbf.gov.tr/duyurular/7-olagan-mali-genel-kurul-denetleme-kurulu-raporlari-faaliyet-programlari-taslak-butceler",
-   "kategori": "Duyurular",
-   "ilk": "2026-11-09T02:48:47+03:00"
-  },
   "duyuru:927": {
    "baslik": "ŞANLIURFA 1./2. KADEME Antrenör Kurs Duyurusu (Yüz Yüze)",
    "tarih": "2026-10-26 17:00",
    "link": "https://tvgfbf.gov.tr/duyurular/sanliurfa-12-kademe-antrenor-kurs-duyurusu-yuz-yuze",
-   "kategori": "Duyurular",
-   "ilk": "2026-11-09T02:48:47+03:00"
-  },
-  "duyuru:926": {
-   "baslik": "ANTENÖR GELİŞİM SEMİNERİ 29.10.2026",
-   "tarih": "2026-10-26 11:40",
-   "link": "https://tvgfbf.gov.tr/duyurular/antenor-gelisim-semineri-29102026",
-   "kategori": "Duyurular",
-   "ilk": "2026-11-09T02:48:47+03:00"
-  },
-  "duyuru:925": {
-   "baslik": "ANTENÖR GELİŞİM SEMİNERİ 28.10.2026",
-   "tarih": "2026-10-26 11:22",
-   "link": "https://tvgfbf.gov.tr/duyurular/antenor-gelisim-semineri-28102026",
-   "kategori": "Duyurular",
-   "ilk": "2026-11-09T02:48:47+03:00"
-  },
-  "duyuru:924": {
-   "baslik": "2026 YILI VÜCUT GELİŞTİRME VE FİTNESS ANTRENÖR VİZE EĞİTİMİ",
-   "tarih": "2026-10-21 10:33",
-   "link": "https://tvgfbf.gov.tr/duyurular/2026-yili-vucut-gelistirme-ve-fitness-antrenor-vize-egitimi",
-   "kategori": "Duyurular",
-   "ilk": "2026-11-09T02:48:47+03:00"
-  },
-  "duyuru:923": {
-   "baslik": "7.Olağan Mali Genel Kurul Kesin Delege Listesi",
-   "tarih": "2026-10-19 17:13",
-   "link": "https://tvgfbf.gov.tr/duyurular/7olagan-mali-genel-kurul-kesin-delege-listesi",
-   "kategori": "Duyurular",
-   "ilk": "2026-11-09T02:48:47+03:00"
-  },
-  "duyuru:922": {
-   "baslik": "İSTANBUL 1. KADEME Antrenör Kurs Duyurusu (Yüz Yüze)",
-   "tarih": "2026-10-15 17:24",
-   "link": "https://tvgfbf.gov.tr/duyurular/istanbul-1-kademe-antrenor-kurs-duyurusu-yuz-yuze",
    "kategori": "Duyurular",
    "ilk": "2026-11-09T02:48:47+03:00"
   },
@@ -92,32 +29,11 @@
    "kategori": "Duyurular",
    "ilk": "2026-11-09T02:48:47+03:00"
   },
-  "duyuru:920": {
-   "baslik": "TRABZON 1./3. KADEME Antrenör Kurs Duyurusu (Yüz Yüze)",
-   "tarih": "2026-10-13 17:06",
-   "link": "https://tvgfbf.gov.tr/duyurular/trabzon-13-kademe-antrenor-kurs-duyurusu-yuz-yuze",
-   "kategori": "Vücut Geliştirme Duyuruları",
-   "ilk": "2026-11-09T02:48:47+03:00"
-  },
   "duyuru:919": {
    "baslik": "YALOVA 1./2. KADEME Antrenör Kurs Duyurusu (Yüz Yüze)",
    "tarih": "2026-10-13 17:01",
    "link": "https://tvgfbf.gov.tr/duyurular/yalova-12-kademe-antrenor-kurs-duyurusu-yuz-yuze",
    "kategori": "Vücut Geliştirme Duyuruları",
-   "ilk": "2026-11-09T02:48:47+03:00"
-  },
-  "duyuru:918": {
-   "baslik": "7. Olağan Genel Kurul Çağrısı ve Geçici Delege Belgesi",
-   "tarih": "2026-10-12 17:44",
-   "link": "https://tvgfbf.gov.tr/duyurular/7-olagan-genel-kurul-cagrisi-ve-gecici-delege-belgesi",
-   "kategori": "Duyurular",
-   "ilk": "2026-11-09T02:48:47+03:00"
-  },
-  "duyuru:916": {
-   "baslik": "7.MALİ GENEL KURUL GÜNCEL DUYURUSU",
-   "tarih": "2026-10-08 11:57",
-   "link": "https://tvgfbf.gov.tr/duyurular/7mali-genel-kurul-guncel-duyurusu",
-   "kategori": "Duyurular",
    "ilk": "2026-11-09T02:48:47+03:00"
   },
   "duyuru:917": {
@@ -134,13 +50,6 @@
    "kategori": "Vücut Geliştirme Duyuruları",
    "ilk": "2026-11-09T02:48:47+03:00"
   },
-  "duyuru:914": {
-   "baslik": "7. MALİ GENEL KURUL DELEGE İSİMLERİ BİLDİRİSİ",
-   "tarih": "2026-10-01 10:28",
-   "link": "https://tvgfbf.gov.tr/duyurular/7-mali-genel-kurul-delege-isimleri-bildirisi",
-   "kategori": "Duyurular",
-   "ilk": "2026-11-09T02:48:47+03:00"
-  },
   "duyuru:913": {
    "baslik": "İSTANBUL 1./2. KADEME Antrenör Kurs Duyurusu (Yüz Yüze)",
    "tarih": "2026-09-23 17:28",
@@ -148,45 +57,10 @@
    "kategori": "Vücut Geliştirme Duyuruları",
    "ilk": "2026-11-09T02:48:47+03:00"
   },
-  "duyuru:912": {
-   "baslik": "CANLI YAYINDAYIZ",
-   "tarih": "2026-09-23 12:16",
-   "link": "https://tvgfbf.gov.tr/duyurular/canli-yayindayiz",
-   "kategori": "Duyurular",
-   "ilk": "2026-11-09T02:48:47+03:00"
-  },
-  "duyuru:911": {
-   "baslik": "18.09.2026 NOTER HUZURUNDA DELEGE BELİRGE KURA ÇEKİMİ NOTER TUTANAĞI",
-   "tarih": "2026-09-22 11:50",
-   "link": "https://tvgfbf.gov.tr/duyurular/18-09-2026-noter-huzurunda-delege-beli-rge-kura-ceki-mi-noter",
-   "kategori": "Duyurular",
-   "ilk": "2026-11-09T02:48:47+03:00"
-  },
-  "duyuru:910": {
-   "baslik": "Kamuoyuna Resmi Uyarı",
-   "tarih": "2026-09-19 23:43",
-   "link": "https://tvgfbf.gov.tr/duyurular/kamuoyuna-resmi-uyari",
-   "kategori": "Duyurular",
-   "ilk": "2026-11-09T02:48:47+03:00"
-  },
-  "duyuru:908": {
-   "baslik": "İtirazlar Sonrası Noter Huzurunda Kura Çekimine Katılacak Kulüpler, Faal Olmayan Millî Sporcular ve Faal Olmayan Hakemler Listesi",
-   "tarih": "2026-09-16 10:55",
-   "link": "https://tvgfbf.gov.tr/duyurular/i-tirazlar-sonrasi-noter-huzurunda-kura-cekimine-katilacak",
-   "kategori": "Duyurular",
-   "ilk": "2026-11-09T02:48:47+03:00"
-  },
   "duyuru:907": {
    "baslik": "ANKARA 2. KADEME Antrenör Kurs Duyurusu (Yüz Yüze)",
    "tarih": "2026-09-14 10:14",
    "link": "https://tvgfbf.gov.tr/duyurular/ankara-2-kademe-antrenor-kurs-duyurusu-yuz-yuze-yuz-yuz",
-   "kategori": "Vücut Geliştirme Duyuruları",
-   "ilk": "2026-11-09T02:48:47+03:00"
-  },
-  "duyuru:906": {
-   "baslik": "ANKARA 1.KADEME Antrenör Kurs Duyurusu(1.GRUP- 2.GRUP)",
-   "tarih": "2026-09-14 10:06",
-   "link": "https://tvgfbf.gov.tr/duyurular/ankara-1-kademe-antrenor-kurs-duyurusu-1-grup-2-grup-yuz-yuze",
    "kategori": "Vücut Geliştirme Duyuruları",
    "ilk": "2026-11-09T02:48:47+03:00"
   },
@@ -204,117 +78,12 @@
    "kategori": "Vücut Geliştirme Duyuruları",
    "ilk": "2026-11-09T02:48:47+03:00"
   },
-  "duyuru:903": {
-   "baslik": "TÜRKİYE VÜCUT GELİŞTİRME FITNESS FEDERASYONU 7. MALİ KURUL DUYURUSU",
-   "tarih": "2026-09-10 17:52",
-   "link": "https://tvgfbf.gov.tr/duyurular/turki-ye-vucut-geli-sti-rme-fitness-federasyonu-7-mali-kurul",
-   "kategori": "Haberler",
-   "ilk": "2026-11-09T02:48:47+03:00"
-  },
-  "etkinlik:50": {
-   "baslik": "SİVAS 2. Kademe Kurs Duyurusu",
-   "tarih": "2026-01-16 16:02",
-   "link": "https://tvgfbf.gov.tr/etkinlikler/sivas-2-kademe-kurs-duyurusu",
-   "kategori": "Kurs",
-   "ilk": "2026-11-09T02:48:47+03:00"
-  },
-  "etkinlik:49": {
-   "baslik": "BİLEK GÜREŞİ ADAY HAKEM KURSU 16-17-18 OCAK KOCAELİ",
-   "tarih": "2026-01-06 17:05",
-   "link": "https://tvgfbf.gov.tr/etkinlikler/bilek-guresi-aday-hakem-kursu-16-17-18-ocak-kocaeli",
-   "kategori": "Kurs",
-   "ilk": "2026-11-09T02:48:47+03:00"
-  },
-  "etkinlik:47": {
-   "baslik": "09-11 MAYIS 2025 YILI TÜRKİYE ÇOCUK FITNESS ŞAMPİYONASI KUŞADASI, AYDIN ÇOCUK FITNESS RESMİ SONUÇLARI",
-   "tarih": "2025-05-11 12:00",
-   "link": "https://tvgfbf.gov.tr/etkinlikler/09-11-mayis-2025-yili-turkiye-cocuk-fitness-sampiyonasi",
-   "kategori": "Faaliyet",
-   "ilk": "2026-11-09T02:48:47+03:00"
-  },
-  "etkinlik:37": {
-   "baslik": "7-12 Nisan 2025 Türkiye Bilek Güreşi Avrupa Şampiyonası Milli Takım Seçmeleri Sonuçları Yayınlandı. – Türkiye Vücut Geliştirme Fitness Ve Bilek Güreşi Federasyonu",
-   "tarih": "2026-01-02 11:55",
-   "link": "https://tvgfbf.gov.tr/etkinlikler/7-12-nisan-2025-turkiye-bilek-guresi-avrupa-sampiyonasi",
-   "kategori": "Faaliyet",
-   "ilk": "2026-11-09T02:48:47+03:00"
-  },
-  "etkinlik:38": {
-   "baslik": "03-06 NİSAN 2025 TÜRKİYE AHMET ENÜNLÜ VÜCUT GELİŞTİRME FİTNESS ŞAMPİYONASI VE AVRUPA MİLLİ TAKIM SEÇMELERİ SONUÇLARI",
-   "tarih": "2026-01-02 11:55",
-   "link": "https://tvgfbf.gov.tr/etkinlikler/03-06-nisan-2025-turkiye-ahmet-enunlu-vucut-gelistirme",
-   "kategori": "Faaliyet",
-   "ilk": "2026-11-09T02:48:47+03:00"
-  },
-  "etkinlik:39": {
-   "baslik": "06-09 MART 2024 AVRUPA ŞAMPİYONASI MİLLİ TAKIM SEÇMELERİ YARIŞMA SONUÇLARI",
-   "tarih": "2026-01-02 11:55",
-   "link": "https://tvgfbf.gov.tr/etkinlikler/06-09-mart-2024-avrupa-sampiyonasi-milli-takim",
-   "kategori": "Faaliyet",
-   "ilk": "2026-11-09T02:48:47+03:00"
-  },
-  "etkinlik:42": {
-   "baslik": "28 – 31 AĞUSTOS 2024 DÜNYA ŞAMPİYONASI MİLLİ TAKIM SEÇMELERİ YARIŞMA SONUÇLARI YAYINLANDI.",
-   "tarih": "2026-01-02 11:55",
-   "link": "https://tvgfbf.gov.tr/etkinlikler/28-31-agustos-2024-dunya-sampiyonasi-milli-takim",
-   "kategori": "Faaliyet",
-   "ilk": "2026-11-09T02:48:47+03:00"
-  },
-  "etkinlik:40": {
-   "baslik": "OHANNES MARGOSYAN VÜCUT GELİŞTİRME-FITNESS ŞAMPİYONASI2024 AVRUPA ŞAMPİYONASI MİLLİ TAKIM SEÇMELERİ KAYIT VE TARTI LİSTESİ",
-   "tarih": "2026-01-02 11:55",
-   "link": "https://tvgfbf.gov.tr/etkinlikler/ohannes-margosyan-vucut-gelistirme-fitness-sampiyonasi2024",
-   "kategori": "Faaliyet",
-   "ilk": "2026-11-09T02:48:47+03:00"
-  },
-  "etkinlik:43": {
-   "baslik": "29 MART – 02 NİSAN 2023 TÜRKİYE VÜCUT GELİŞTİRME ve FİTNESS ŞAMPİYONASI AVRUPA MİLLİ TAKIM SEÇMELERİ MÜSABAKA SONUÇLARI",
-   "tarih": "2026-01-02 11:55",
-   "link": "https://tvgfbf.gov.tr/etkinlikler/29-mart-02-nisan-2023-turkiye-vucut-gelistirme-ve",
-   "kategori": "Faaliyet",
-   "ilk": "2026-11-09T02:48:47+03:00"
-  },
-  "etkinlik:41": {
-   "baslik": "27 EYLÜL- 1 EKİM 2023 TÜRKİYE VÜCUT GELİŞTİRME VE FİTNESS ŞAMPİYONASI DÜNYA ŞAMPİYONASI MİLLİ TAKIM SEÇMELERİ YARIŞMA SONUÇLARI",
-   "tarih": "2026-01-02 11:55",
-   "link": "https://tvgfbf.gov.tr/etkinlikler/27-eylul-1-ekim-2023turkiye-vucut-gelistirme-ve-fitness",
-   "kategori": "Faaliyet",
-   "ilk": "2026-11-09T02:48:47+03:00"
-  },
-  "seminer:2": {
-   "baslik": "2026 Antrenör Vize Gelişim Semineri",
-   "tarih": "2026-01-16 15:59",
-   "link": "https://tvgfbf.gov.tr/seminerler/2026-antrenor-vize-gelisim-semineri",
-   "kategori": "",
-   "ilk": "2026-11-09T02:48:47+03:00"
-  },
-  "duyuru:935": {
-   "baslik": "OLAĞAN MALİ GENEL KURULUMUZ HAKKINDA DUYURU",
-   "tarih": "2026-11-09 12:53",
-   "link": "https://tvgfbf.gov.tr/duyurular/olagan-mali-genel-kurulumuz-hakkinda-duyuru",
-   "kategori": "Duyurular",
-   "ilk": "2026-11-09T12:55:46+03:00"
-  },
-  "duyuru:936": {
-   "baslik": "İSTANBUL 1. KADEME Antrenör Kurs Duyurusu (Yüz Yüze)",
-   "tarih": "2026-11-09 17:17",
-   "link": "https://tvgfbf.gov.tr/duyurular/istanbul-1-kademe-antrenor-kurs-duyurusu-yuz-yuze",
-   "kategori": "Duyurular",
-   "ilk": "2026-11-09T17:27:52+03:00"
-  },
   "duyuru:937": {
    "baslik": "İSTANBUL 2. KADEME (1.GRUP/2. GRUP) Antrenör Kurs Duyurusu (Yüz Yüze)",
    "tarih": "2026-11-09 12:23",
    "link": "https://tvgfbf.gov.tr/duyurular/istanbul-2-kademe-1grup2-grup-antrenor-kurs-duyurusu-yuz-yuze",
    "kategori": "Vücut Geliştirme Duyuruları",
    "ilk": "2026-11-10T12:32:18+03:00"
-  },
-  "duyuru:938": {
-   "baslik": "YALOVA 1./3. KADEME Antrenör Kurs Duyurusu (Yüz Yüze)",
-   "tarih": "2026-11-11 14:20",
-   "link": "https://tvgfbf.gov.tr/duyurular/yalova-13-kademe-antrenor-kurs-duyurusu-yuz-yuze",
-   "kategori": "Vücut Geliştirme Duyuruları",
-   "ilk": "2026-11-11T14:24:52+03:00"
   },
   "duyuru:939": {
    "baslik": "İSTANBUL 2. KADEME Antrenör Kurs Duyurusu (Yüz Yüze)",
@@ -344,13 +113,6 @@
    "kategori": "Vücut Geliştirme Duyuruları",
    "ilk": "2026-11-13T17:21:01+03:00"
   },
-  "duyuru:943": {
-   "baslik": "BİLEK GÜREŞİ ADAY HAKEM KURSU DUYURUSU 27-28-29 Kasım 2026",
-   "tarih": "2026-11-24 12:05",
-   "link": "https://tvgfbf.gov.tr/duyurular/bilek-guresi-aday-hakem-kursu-duyurusu-27-28-29-kasim-2026",
-   "kategori": "Bilek Güreşi Duyuruları",
-   "ilk": "2026-11-24T12:08:47+03:00"
-  },
   "duyuru:944": {
    "baslik": "YALOVA 1./2. KADEME Antrenör Kurs Duyurusu (Yüz Yüze)",
    "tarih": "2026-11-25 17:20",
@@ -365,117 +127,12 @@
    "kategori": "Vücut Geliştirme Duyuruları",
    "ilk": "2026-11-25T17:33:42+03:00"
   },
-  "duyuru:946": {
-   "baslik": "NEVŞEHİR BİLEK GÜREŞİ ADAY HAKEM KURSU İÇİN BİLGİLENDİRME",
-   "tarih": "2026-11-26 01:00",
-   "link": "https://tvgfbf.gov.tr/duyurular/bilek-guresi-aday-hakem-kursu-icin-bilgilendirme",
-   "kategori": "Bilek Güreşi Duyuruları",
-   "ilk": "2026-11-27T10:56:50+03:00"
-  },
   "duyuru:947": {
    "baslik": "GAZİANTEP 1./2. KADEME Antrenör Kurs Duyurusu (Yüz Yüze)",
    "tarih": "2026-11-27 14:24",
    "link": "https://tvgfbf.gov.tr/duyurular/gaziantep-12-kademe-antrenor-kurs-duyurusu-yuz-yuze",
    "kategori": "Vücut Geliştirme Duyuruları",
    "ilk": "2026-11-27T14:30:07+03:00"
-  },
-  "duyuru:948": {
-   "baslik": "Fitness sektörünün hızlı büyümesinin arkasında hangi faktörler var? | Spor 360",
-   "tarih": "2026-11-28 16:01",
-   "link": "https://tvgfbf.gov.tr/duyurular/fitness-sektorunun-hizli-buyumesinin-arkasinda-hangi-faktorler-var-spor-360",
-   "kategori": "Haberler",
-   "ilk": "2026-11-28T16:04:46+03:00"
-  },
-  "duyuru:949": {
-   "baslik": "BURSA 1.Kademe Temel Antrenör Kurs Duyurusu (BİLEK GÜREŞİ)",
-   "tarih": "2026-11-30 12:28",
-   "link": "https://tvgfbf.gov.tr/duyurular/bursa-1kademe-temel-antrenor-kurs-duyurusu-bilek-guresi",
-   "kategori": "Bilek Güreşi Duyuruları",
-   "ilk": "2026-11-30T11:48:48+03:00"
-  },
-  "duyuru:950": {
-   "baslik": "BİNGOL- MALATYA- VAN BİLEK GÜREŞİ ADAY HAKEM KURSU DUYURULARIMIZ",
-   "tarih": "2026-11-30 16:16",
-   "link": "https://tvgfbf.gov.tr/duyurular/bilek-guresi-aday-hakem-kursu-duyurularimiz",
-   "kategori": "Bilek Güreşi Duyuruları",
-   "ilk": "2026-11-30T16:18:59+03:00"
-  },
-  "duyuru:951": {
-   "baslik": "ORDU BİLEK GÜREŞİ ADAY HAKEM KURSUMUZ",
-   "tarih": "2026-12-01 12:00",
-   "link": "https://tvgfbf.gov.tr/duyurular/bilek-guresi-aday-hakem-kursumuz",
-   "kategori": "Bilek Güreşi Duyuruları",
-   "ilk": "2026-12-01T12:05:31+03:00"
-  },
-  "duyuru:952": {
-   "baslik": "BURSA 2.Kademe Temel Antrenör Kurs Duyurusu (BİLEK GÜREŞİ)",
-   "tarih": "2026-12-01 16:45",
-   "link": "https://tvgfbf.gov.tr/duyurular/bursa-2kademe-temel-antrenor-kurs-duyurusu-bilek-guresi",
-   "kategori": "Bilek Güreşi Duyuruları",
-   "ilk": "2026-12-01T16:47:42+03:00"
-  },
-  "duyuru:953": {
-   "baslik": "Türkiye Şampiyonası, Avrupa Şampiyonası ve Milli Takım Seçmeleri",
-   "tarih": "2026-12-01 21:12",
-   "link": "https://tvgfbf.gov.tr/duyurular/turkiye-sampiyonasi-avrupa-sampiyonasi-ve-milli-takim-secmeleri",
-   "kategori": "Vücut Geliştirme Duyuruları",
-   "ilk": "2026-12-01T21:14:36+03:00"
-  },
-  "duyuru:954": {
-   "baslik": "World Sports Istanbul 2027",
-   "tarih": "2026-12-02 19:58",
-   "link": "https://tvgfbf.gov.tr/duyurular/world-sports-istanbul-2027",
-   "kategori": "Vücut Geliştirme Duyuruları",
-   "ilk": "2026-12-02T20:00:48+03:00"
-  },
-  "duyuru:955": {
-   "baslik": "Başkanımız Koray Girgin Ülke TV'de Gündemleri Değerlendirdi",
-   "tarih": "2026-12-03 00:36",
-   "link": "https://tvgfbf.gov.tr/duyurular/baskanimiz-koray-girgin-ulke-tvde-gundemleri-degerlendirdi",
-   "kategori": "Duyurular",
-   "ilk": "2026-12-03T00:39:19+03:00"
-  },
-  "duyuru:956": {
-   "baslik": "Vücut Geliştirme & Fitness Türkiye Şampiyonası ve Dünya Şampiyonası Milli Takım Seçmeleri 2027",
-   "tarih": "2026-12-04 21:25",
-   "link": "https://tvgfbf.gov.tr/duyurular/vucut-gelistirme-fitness-turkiye-sampiyonasi-ve-dunya-sampiyonasi-milli-takim-secmeleri-2027",
-   "kategori": "Vücut Geliştirme Duyuruları",
-   "ilk": "2026-12-04T21:27:23+03:00"
-  },
-  "etkinlik:51": {
-   "baslik": "Vücut Geliştirme & Fitness Türkiye Şampiyonası ve Dünya Şampiyonası Milli Takım Seçmeleri 2027",
-   "tarih": "2026-12-04 21:19",
-   "link": "https://tvgfbf.gov.tr/etkinlikler/vucut-gelistirme-fitness-turkiye-sampiyonasi-ve-dunya-sampiyonasi-milli-takim-secmeleri-2027",
-   "kategori": "Yarışma",
-   "ilk": "2026-12-04T21:28:24+03:00"
-  },
-  "duyuru:958": {
-   "baslik": "İSTANBUL 1. KADEME (1.GRUP/2. GRUP) Antrenör Kurs Duyurusu (Yüz Yüze)",
-   "tarih": "2026-12-08 17:11",
-   "link": "https://tvgfbf.gov.tr/duyurular/istanbul-1-kademe-1grup2-grup-antrenor-kurs-duyurusu-yuz-yuze",
-   "kategori": "Vücut Geliştirme Duyuruları",
-   "ilk": "2026-12-08T17:15:53+03:00"
-  },
-  "duyuru:959": {
-   "baslik": "İSTANBUL 4. KADEME Antrenör Kurs Duyurusu (Yüz Yüze)",
-   "tarih": "2026-12-08 17:16",
-   "link": "https://tvgfbf.gov.tr/duyurular/istanbul-4-kademe-antrenor-kurs-duyurusu-yuz-yuze",
-   "kategori": "Vücut Geliştirme Duyuruları",
-   "ilk": "2026-12-08T17:19:53+03:00"
-  },
-  "duyuru:957": {
-   "baslik": "2026 HFA Küresel Üye Tutundurma (Retention) Raporu: Yönetici Özeti",
-   "tarih": "2026-12-08 10:20",
-   "link": "https://tvgfbf.gov.tr/duyurular/2026-hfa-kuresel-uye-tutundurma-retention-raporu-yonetici-ozeti",
-   "kategori": "Haberler",
-   "ilk": "2026-12-08T21:54:46+03:00"
-  },
-  "duyuru:960": {
-   "baslik": "BİLEK GÜREŞİ VİZE DUYURUSU",
-   "tarih": "2026-12-09 15:07",
-   "link": "https://tvgfbf.gov.tr/duyurular/bilek-guresi-vize-duyurusu",
-   "kategori": "Bilek Güreşi Duyuruları",
-   "ilk": "2026-12-09T15:12:31+03:00"
   },
   "duyuru:961": {
    "baslik": "SİVAS 1./2./3. KADEME Antrenör Kurs Duyurusu (Yüz Yüze)",
@@ -490,115 +147,11 @@
    "link": "https://tvgfbf.gov.tr/duyurular/balikesir-12-kademe-antrenor-kurs-duyurusu-yuz-yuze",
    "kategori": "Vücut Geliştirme Duyuruları",
    "ilk": "2026-12-14T11:10:55+03:00"
-  },
-  "duyuru:963": {
-   "baslik": "ADAY HEKEMLİKLERİ İPTAL EDİLEN HAKEMLER LİSTESİ",
-   "tarih": "2026-12-14 13:51",
-   "link": "https://tvgfbf.gov.tr/duyurular/aday-hekemlikleri-iptal-edilen-hakemler-listesi",
-   "kategori": "Duyurular",
-   "ilk": "2026-12-14T13:57:50+03:00"
-  },
-  "duyuru:964": {
-   "baslik": "2027 YILI BİLEK GÜREŞİ HAKEM VİZE SEMİNERİ DUYURUSU",
-   "tarih": "2026-12-16 11:13",
-   "link": "https://tvgfbf.gov.tr/duyurular/2027-yili-bilek-guresi-hakem-vize-semineri-duyurusu",
-   "kategori": "Duyurular",
-   "ilk": "2026-12-16T11:16:15+03:00"
-  },
-  "duyuru:965": {
-   "baslik": "ADAY HAKEMLERİMİZİN DİKKATİNE: İL HAKEMLİĞİNE TERFİ SEMİNERİ",
-   "tarih": "2026-12-16 11:16",
-   "link": "https://tvgfbf.gov.tr/duyurular/aday-hakemlerimizin-dikkatine-il-hakemligine-terfi-semineri",
-   "kategori": "Duyurular",
-   "ilk": "2026-12-16T11:17:15+03:00"
-  },
-  "duyuru:966": {
-   "baslik": "MANİSA BİLEK GÜREŞİ ADAY HAKEM KURSU",
-   "tarih": "2026-12-16 17:18",
-   "link": "https://tvgfbf.gov.tr/duyurular/manisa-bilek-guresi-aday-hakem-kursu",
-   "kategori": "Bilek Güreşi Duyuruları",
-   "ilk": "2026-12-16T17:23:01+03:00"
-  },
-  "duyuru:967": {
-   "baslik": "2027 Türkiye Bilek Güreşi Şampiyonası, Milli Takım Seçmeleri ve Masterler Türkiye Şampiyonası",
-   "tarih": "2026-12-17 20:16",
-   "link": "https://tvgfbf.gov.tr/duyurular/2027-turkiye-bilek-guresi-sampiyonasi-milli-takim-secmeleri-ve-masterler-turkiye-sampiyonasi",
-   "kategori": "Bilek Güreşi Duyuruları",
-   "ilk": "2026-12-17T20:18:57+03:00"
-  },
-  "duyuru:968": {
-   "baslik": "2027 Yılı Vücut Geliştirme Fitness Hakem Gelişim ve Vize Semineri",
-   "tarih": "2026-12-18 19:54",
-   "link": "https://tvgfbf.gov.tr/duyurular/2027-yili-vucut-gelistirme-fitness-hakem-gelisim-ve-vize-semineri",
-   "kategori": "Duyurular",
-   "ilk": "2026-12-18T19:57:49+03:00"
-  },
-  "duyuru:969": {
-   "baslik": "EĞİTMEN EĞİTİCİSİ SINAVI DUYURUSU",
-   "tarih": "2026-12-25 17:15",
-   "link": "https://tvgfbf.gov.tr/duyurular/egitmen-egiticisi-sinavi-duyurusu",
-   "kategori": "Duyurular",
-   "ilk": "2026-12-25T17:18:52+03:00"
-  },
-  "duyuru:970": {
-   "baslik": "VÜCUT GELİŞTİRME-FİTNESS VE BİLEK GÜREŞİ SPORCULARININ DİKKATİNE",
-   "tarih": "2026-12-28 16:09",
-   "link": "https://tvgfbf.gov.tr/duyurular/vucut-gelistirme-fitness-ve-bilek-guresi-sporcularinin-dikkatine",
-   "kategori": "Duyurular",
-   "ilk": "2026-12-28T16:11:04+03:00"
-  },
-  "duyuru:971": {
-   "baslik": "TÜRKİYE VÜCUT GELİŞTİRME FİTNESS VE BİLEK GÜREŞİ FEDERASYONU SPORCU LİSANS, VİZE VE TRANSFER TALİMATI",
-   "tarih": "2026-12-28 16:34",
-   "link": "https://tvgfbf.gov.tr/duyurular/turkiye-vucut-gelistirme-fitness-ve-bilek-guresi-federasyonu-sporcu-lisans-vize-ve-transfer-talimati",
-   "kategori": "Duyurular",
-   "ilk": "2026-12-28T16:48:22+03:00"
-  },
-  "duyuru:972": {
-   "baslik": "Lisans, Vize ve Kafile Duyurusu",
-   "tarih": "2026-12-28 15:51",
-   "link": "https://tvgfbf.gov.tr/duyurular/lisans-vize-ve-kafile-duyurusu",
-   "kategori": "Duyurular",
-   "ilk": "2026-12-28T16:53:22+03:00"
   }
  },
- "kaynaklar": {
-  "duyurular": {
-   "baz_alindi": true,
-   "son_basari": "2026-12-29T20:55:00+03:00"
-  },
-  "etkinlikler": {
-   "baz_alindi": true,
-   "son_basari": "2026-12-29T20:55:03+03:00"
-  },
-  "seminerler": {
-   "baz_alindi": true,
-   "son_basari": "2026-12-29T20:55:05+03:00"
-  }
- },
- "son_okuma": {
-  "zaman": "2026-12-29T20:55:00+03:00",
-  "en_yeni": [
-   {
-    "baslik": "VÜCUT GELİŞTİRME-FİTNESS VE BİLEK GÜREŞİ SPORCULARININ DİKKATİNE",
-    "tarih": "2026-12-28 16:09",
-    "link": "https://tvgfbf.gov.tr/duyurular/vucut-gelistirme-fitness-ve-bilek-guresi-sporcularinin-dikkatine",
-    "kategori": "Duyurular"
-   },
-   {
-    "baslik": "Lisans, Vize ve Kafile Duyurusu",
-    "tarih": "2026-12-28 15:51",
-    "link": "https://tvgfbf.gov.tr/duyurular/lisans-vize-ve-kafile-duyurusu",
-    "kategori": "Duyurular"
-   },
-   {
-    "baslik": "EĞİTMEN EĞİTİCİSİ SINAVI DUYURUSU",
-    "tarih": "2026-12-25 17:15",
-    "link": "https://tvgfbf.gov.tr/duyurular/egitmen-egiticisi-sinavi-duyurusu",
-    "kategori": "Duyurular"
-   }
-  ]
- },
+ "baz_alindi": true,
+ "son_basari": "2026-12-29T20:55:00+03:00",
+ "son_ilan": "2026-12-29T20:56:09+03:00",
  "okumalar": {
   "2026-12-28T21": [
    59,
@@ -694,9 +247,14 @@
   ],
   "2026-12-29T20": [
    56,
-   0
+   3
   ]
  },
- "alarm": null,
- "son_rapor": "2026-12-29"
+ "sorunlar": {
+  "okuma": {
+   "bas": "2026-12-29T20:57:29+03:00",
+   "sebep": "site okunamıyor: siteye bağlanılamadı (ConnectTimeout)"
+  }
+ },
+ "alarm": null
 }
