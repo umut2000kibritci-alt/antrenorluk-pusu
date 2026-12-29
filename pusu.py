@@ -1,27 +1,39 @@
 # -*- coding: utf-8 -*-
 """
-PUSU SİSTEMİ v4 — TVGFBF duyuru takip botu
+PUSU SİSTEMİ v5 — 2. kademe kurs duyurusu takip botları
 
-Duyuruları dakikada bir okur, yeni çıkanı hemen bildirir. Bir çalışma ~5 saat nöbet tutar;
+İki bot, tek motor:
+  fitness → TVGFBF duyuruları (JSON API), sadece 2. kademe antrenörlük ilanları
+  pilates → TCF faaliyet listesi (HTML tablo), sadece Pilates 2. kademe kursları
+
+Her bot kaynağını dakikada bir okur, yeni ilanı hemen bildirir. Bir çalışma ~5 saat nöbet tutar;
 cron-job.org'un 30 dk'da bir başlattığı sıradaki çalışma kuyrukta bekler ve nöbeti devralır.
 
-Kaynak: sitenin herkese açık JSON API'si (robots.txt izin veriyor).
+Bildirimler:
+  İlan   → botun kendi kanalı
+  Sorun  → her iki bot için de NTFY_KANAL; sadece ilgilenmeye değer olanlar (bkz. SORUN_ESIK)
+  Bekçi  → ntfy'ye 8 saat sonrası için "bot durdu" mesajı bırakılır ve bot çalıştıkça ertelenir;
+           bot tamamen durursa erteleyen kalmaz, mesaj kendiliğinden gelir
+
 Site isteği reddederse (bot koruması) kimlik gizlenmez, koruma aşılmaya çalışılmaz: 10 dk ara
 verilir, üst üste 3 deneme başarısızsa çalışma biter ve sıra olağan bir sonrakine geçer.
 
 Kullanım:
-  python pusu.py              → nöbet tut (bildirim gönderir, durum.json'u günceller)
-  python pusu.py --tek-tur    → bir kez kontrol et ve çık
-  python pusu.py --listele    → sadece oku ve listele (kayıt/bildirim yok)
-Ortam değişkenleri: NTFY_KANAL (zorunlu, GitHub Secret), BILDIRIM_ONEKI (test için, ör. "TEST")
+  python pusu.py fitness|pilates              → nöbet tut
+  python pusu.py fitness|pilates --tek-tur    → bir kez kontrol et ve çık
+  python pusu.py fitness|pilates --listele    → sadece oku ve listele (kayıt/bildirim yok)
+Ortam değişkenleri (GitHub Secret): NTFY_KANAL, NTFY_KANAL_PILATES; test için BILDIRIM_ONEKI
 """
 
+import html
 import json
 import os
 import re
 import subprocess
 import sys
 import time
+import traceback
+import unicodedata
 from datetime import datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -29,40 +41,31 @@ from zoneinfo import ZoneInfo
 import requests
 
 # ══════════════════════════════ AYARLAR ══════════════════════════════
-NTFY_KANAL = (os.environ.get("NTFY_KANAL") or "").replace("\ufeff", "").strip()
-BILDIRIM_ONEKI = (os.environ.get("BILDIRIM_ONEKI") or "").strip()
-SITE = "https://tvgfbf.gov.tr"
-SAYFA = f"{SITE}/duyurular"
-KIMLIK = "PusuDuyuruTakip/4.1 (kisisel duyuru takibi)"
-
-# ad: (API yolu, sitedeki detay sayfası kökü, hafızadaki kimlik öneki)
-KAYNAKLAR = {
-    "duyurular": ("/api/duyurular?page=1&per_page=30", "/duyurular/", "duyuru"),
-    "etkinlikler": ("/api/etkinlikler?per_page=100", "/etkinlikler/", "etkinlik"),
-    "seminerler": ("/api/seminerler?per_page=100", "/seminerler/", "seminer"),
-}
-ZORUNLU = "duyurular"
-ONEMLI_KELIMELER = ["kurs", "kademe", "antrenor", "seminer", "vize", "on kayit"]
-
-TUR_SN = 60                 # duyurular bu aralıkla okunur
-YAN_KAYNAK_SN = 5 * 60      # etkinlikler ve seminerler
-KISA_LISTE = 10             # nöbet sürerken sadece en yeni 10 duyuru istenir (siteye az yük)
+KIMLIK = "PusuDuyuruTakip/5.0 (kisisel duyuru takibi)"
+TUR_SN = 60                 # kaynak bu aralıkla okunur
 ARA_SN = 10 * 60            # site reddederse / üst üste okunamazsa verilen ara
 ARA_HAKKI = 3               # bu kadar ara sonunda hâlâ okunamıyorsa çalışma biter
 NOBET_SN = 5 * 3600 + 20 * 60  # GitHub'ın 6 saat sınırının altında
 KAYIT_SN = 3600             # yeni bir şey yoksa sayaçlar saatte bir repoya yazılır
-ALARM_SAAT = 2              # bu kadar saat hiç okunamazsa "kör" alarmı (kısa retler bildirilmez)
-HATIRLATMA_SAAT = 12        # kör kalmaya devam ederse hatırlatma aralığı
-BAYAT_GUN = 30              # en yeni duyuru bundan eskiyse okuma başarılı sayılmaz
-BAYAT_HATIRLATMA_SAAT = 72  # site gerçekten sessizse de her gün rahatsız etmesin
-ESKI_GUN = 10               # bundan eski tarihli kayıt "yeni" sayılmaz (yeniden yayınlanan eski kayıt)
-TOPLU_ESIK = 6              # aynı anda bundan fazla yeni kayıt = tek özet bildirim
-GUNLUK_RAPOR_SAATI = 9
-DURUM_SURUMU = 4
 
-DURUM_DOSYASI = Path("durum.json")
+# Sorun bu süre boyunca kesintisiz sürerse bildirilir. (Aralık 2026'da görülen kısa retler ~26 dk.)
+SORUN_ESIK = {"okuma": timedelta(hours=3), "bildirim": timedelta(hours=1), "hafıza": timedelta(hours=3),
+              "bayat": timedelta(0), "sessizlik": timedelta(0)}
+YAVAS_SORUNLAR = {"bayat", "sessizlik"}   # acil değil, seyrek hatırlatılır
+HATIRLATMA = timedelta(hours=24)
+YAVAS_HATIRLATMA = timedelta(days=14)
+SORUN_SAATLERI = (8, 23)    # sorun mesajı gece gönderilmez, sabahı bekler (ilanlar her saat gider)
+SESSIZLIK_GUN = 75          # bu kadar gün hiç ilan çıkmazsa filtre/site değişmiş olabilir (geçmişte en çok 60)
+BAYAT_GUN = 30              # fitness: en yeni duyuru bundan eskiyse liste donmuş olabilir
+BEKCI_SAAT = 8              # bot bu kadar saat hiç çalışmazsa "durmuş" mesajı gelir
+BEKCI_YENILE_SN = 30 * 60
+ESKI_GUN = 10               # fitness: bundan eski tarihli kayıt "yeni" sayılmaz
+TEKRAR_GUN = 3              # aynı ilan silinip yeniden yayınlanırsa bu süre içinde tekrar bildirilmez
+DURUM_SURUMU = 5
+
 DEBUG = Path("debug")
 TR = ZoneInfo("Europe/Istanbul")
+RET_KODLARI = (401, 403, 406, 415, 429)
 RET_IPUCLARI = ("access denied", "bot-protection", "one moment", "just a moment", "captcha",
                 "checking your browser", "attention required", "security check")
 AYLAR = ["", "Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos",
@@ -74,123 +77,105 @@ def simdi():
     return datetime.now(TR)
 
 
+def damga(t=None):
+    return (t or simdi()).isoformat(timespec="seconds")
+
+
 def log(mesaj):
     print(f"[{simdi():%H:%M:%S}] {mesaj}", flush=True)
 
 
-def ascii_katla(metin):
-    metin = (metin or "").replace("İ", "i").replace("I", "ı").lower()
-    return metin.translate(str.maketrans("ıöüşçğâîû", "iouscgaiu"))
+def kanal(ad):
+    return (os.environ.get(ad) or "").replace("\ufeff", "").strip()
 
 
-def onemli_mi(metin):
-    katli = ascii_katla(metin)
-    return any(k in katli for k in ONEMLI_KELIMELER)
+def katla(metin):
+    """Türkçe harf, büyük/küçük ve aksan farklarını siler: 'İSTANBUL' → 'istanbul'."""
+    ayrik = unicodedata.normalize("NFKD", str(metin or ""))
+    return " ".join("".join(c for c in ayrik if not unicodedata.combining(c)).replace("ı", "i").lower().split())
+
+
+def duz_metin(kaynak):
+    return " ".join(html.unescape(re.sub(r"(?s)<!--.*?-->|<[^>]+>", " ", str(kaynak or ""))).split())
 
 
 def tarih_coz(metin):
-    """'2026-11-06 21:34:00' / '2026-11-06' / ISO → İstanbul saatli datetime, olmazsa None."""
+    """'2026-11-06 21:34:00' / '2026-11-06' / ISO / '21.12.2026' → İstanbul saatli datetime, olmazsa None."""
+    metin = str(metin or "").strip()
     try:
-        t = datetime.fromisoformat(str(metin))
+        if re.fullmatch(r"\d{1,2}\.\d{1,2}\.\d{4}", metin):
+            t = datetime.strptime(metin, "%d.%m.%Y")
+        else:
+            t = datetime.fromisoformat(metin)
     except ValueError:
         return None
     return t.astimezone(TR) if t.tzinfo else t.replace(tzinfo=TR)
 
 
 def tarih_yazi(t, saat=False):
-    """Sitedeki biçim: '6 Kasım 2026'."""
     if not t:
         return "tarih yok"
     return f"{t.day} {AYLAR[t.month]} {t.year}" + (f" {t:%H:%M}" if saat else "")
 
 
-def sure_yazi(sure):
-    dk = int(sure.total_seconds() // 60)
-    if dk >= 1440:
-        return f"{dk // 1440} gün {dk % 1440 // 60} sa"
-    return f"{dk // 60} sa {dk % 60} dk" if dk >= 60 else f"{dk} dk"
+_SAYI = r"(?:(?<!\d)[1-5](?!\d)(?:\s*'?\s*(?:inci|nci|uncu|ncu))?|(?<![a-z])(?:iii|ii|iv|i|v|birinci|ikinci|ucuncu|dorduncu|besinci)(?![a-z]))"
+_BAG = r"(?:/|,|-|–|—|&|\+|(?<![a-z])(?:ve|ile|veya)(?![a-z]))"
+_KADEME = r"(?:kademe|kd(?![a-z]))"
+_ZINCIR = re.compile(rf"((?:{_SAYI}\s*(?:\.\s*{_BAG}?|{_BAG})\s*)*{_SAYI})\s*\.?\s*{_KADEME}")
+_DEGER = {"i": 1, "ii": 2, "iii": 3, "iv": 4, "v": 5,
+          "birinci": 1, "ikinci": 2, "ucuncu": 3, "dorduncu": 4, "besinci": 5}
 
 
-def satir(v, uzunluk=110):
-    return f"{tarih_yazi(tarih_coz(v.get('tarih')))} · {v['baslik'][:uzunluk]}"
+def kademeler(metin):
+    """'BALIKESİR 1./2. KADEME …' → {1, 2};  'ANKARA 1. KADEME (1.GRUP/2. GRUP)' → {1};  yoksa boş küme."""
+    k = katla(metin).replace("’", "'")
+    if re.search(r"(?<![a-z])tum kademe", k):
+        return {1, 2, 3, 4, 5}
+    bulunan = set()
+    for zincir in _ZINCIR.findall(k):
+        n = [int(p[0]) if p[0].isdigit() else _DEGER[p] for p in re.findall(_SAYI, zincir)]
+        bulunan.update(n)
+        if re.fullmatch(r"\d\s*\.?\s*[-–—]\s*\d", zincir):  # '1-3. kademe' aralıktır
+            bulunan.update(range(n[0], n[1] + 1))
+    if not bulunan:
+        bulunan = {int(x) for x in re.findall(rf"{_KADEME}\s*[:\-]?\s*([1-5])(?!\d)(?!\s*\.?\s*grup)", k)}
+    return bulunan
 
 
-def en_yeniler(kayitlar, n):
-    return sorted(kayitlar, key=lambda v: v.get("tarih") or "", reverse=True)[:n]
+AY_KATLI = [katla(a) for a in AYLAR[1:]]
+_TARIH = re.compile(r"(?<!\d)(\d{1,2})\s*(?:[./]\s*(\d{1,2})\s*[./]|(" + "|".join(AY_KATLI) + r"))\s*(20\d\d)")
+
+
+def tarihler(katli_metin):
+    """Metindeki geçerli tarihler, sırayla: '19/10/2026', '19.10.2026', '19 ekim 2026' → '19.10.2026'."""
+    adaylar = [f"{int(g):02d}.{int(ay or AY_KATLI.index(ad) + 1):02d}.{yil}"
+               for g, ay, ad, yil in _TARIH.findall(katli_metin)]
+    return [a for a in adaylar if tarih_coz(a)]
 
 
 # ══════════════════════════════ BİLDİRİM ══════════════════════════════
-def bildirim(mesaj, baslik, oncelik=4, etiketler=("loudspeaker",), link=SAYFA):
+def ntfy(veri, deneme_sayisi=3):
     """ntfy'ye gönderir. Gittiyse True; gitmediyse False (çağıran 'gönderildi' saymaz)."""
-    baslik = f"{BILDIRIM_ONEKI} {baslik}".strip()
-    veri = {"topic": NTFY_KANAL, "title": baslik, "message": mesaj, "priority": oncelik,
-            "tags": list(etiketler), "click": link,
-            "actions": [{"action": "view", "label": "Aç", "url": link}]}
-    for deneme in range(3):
+    for deneme in range(deneme_sayisi):
         if deneme:
             time.sleep(5 * deneme)
         try:
             r = requests.post("https://ntfy.sh/", json=veri, timeout=20)
             if r.status_code < 300:
-                log(f"Bildirim gitti: {baslik}")
                 return True
             log(f"ntfy {r.status_code}: {r.text[:120]}")
         except requests.RequestException as e:
             log(f"ntfy hatası: {type(e).__name__}")
-    log(f"BİLDİRİM GÖNDERİLEMEDİ: {baslik}")
     return False
 
 
-# ══════════════════════════════ DURUM (hafıza) ══════════════════════════════
-def durum_yukle():
-    d = {"surum": DURUM_SURUMU, "gorulen": {}, "kaynaklar": {}, "son_okuma": None,
-         "okumalar": {}, "alarm": None, "son_rapor": None}
-    if not DURUM_DOSYASI.exists():
-        return d
-    # Bozuk dosyada bilerek hata verip dururuz: sessizce sıfırlamak yeni duyuruları yutardı.
-    eski = json.loads(DURUM_DOSYASI.read_text(encoding="utf-8"))
-    if eski.get("surum") == DURUM_SURUMU:
-        d.update(eski)
-        if not isinstance(d["okumalar"], dict):  # 4.0'da liste idi
-            d["okumalar"] = {}
-        return d
-    if eski.get("surum") != 3:
-        raise SystemExit(f"durum.json sürümü tanınmıyor: {eski.get('surum')}")
-    d.update(gorulen=eski["gorulen"], son_okuma=eski.get("son_okuma"), son_rapor=eski.get("son_rapor"))
-    for ad, k in eski.get("kaynaklar", {}).items():
-        d["kaynaklar"][ad] = {"baz_alindi": bool(k.get("baz_alindi")), "son_basari": k.get("son_basari")}
-    log(f"durum.json v3 → v4: {len(d['gorulen'])} görülmüş kayıt korundu")
-    return d
-
-
-def durum_yaz(durum):
-    gecici = DURUM_DOSYASI.with_suffix(".tmp")
-    gecici.write_text(json.dumps(durum, ensure_ascii=False, indent=1), encoding="utf-8")
-    gecici.replace(DURUM_DOSYASI)  # yarım yazılmış dosya kalmasın
-
-
-def git(*args):
-    return subprocess.run(["git", *args], capture_output=True, text=True, timeout=60)
-
-
-def repoya_kaydet():
-    """durum.json'u hemen push'lar; çalışma aniden kapansa bile bildirimler tekrarlanmaz."""
-    if not os.environ.get("GITHUB_ACTIONS"):
-        return True
-    dal = os.environ.get("GITHUB_REF_NAME", "main")
-    try:
-        git("add", str(DURUM_DOSYASI))
-        if git("diff", "--staged", "--quiet").returncode:
-            git("commit", "-q", "-m", "Pusu durumu güncellendi")
-        for _ in range(3):
-            p = git("push", "-q", "origin", f"HEAD:{dal}")
-            if p.returncode == 0:
-                return True
-            git("pull", "-q", "--rebase", "origin", dal)
-        log(f"Hafıza repoya yazılamadı, sonraki turda denenecek: {p.stderr.strip()[-150:]}")
-    except subprocess.TimeoutExpired:
-        log("Hafıza repoya yazılamadı (git zaman aşımı), sonraki turda denenecek")
-    return False
+def bildirim(hedef, baslik, mesaj, link, oncelik=4, etiketler=("warning",), eylemler=()):
+    baslik = f"{(os.environ.get('BILDIRIM_ONEKI') or '').strip()} {baslik}".strip()
+    dugmeler = [{"action": "view", "label": ad, "url": url} for ad, url in eylemler if url][:3]
+    tamam = ntfy({"topic": hedef, "title": baslik, "message": mesaj, "priority": oncelik,
+                  "tags": list(etiketler), "click": link, "actions": dugmeler})
+    log(f"Bildirim gitti: {baslik}" if tamam else f"BİLDİRİM GÖNDERİLEMEDİ: {baslik}")
+    return tamam
 
 
 # ══════════════════════════════ OKUMA ══════════════════════════════
@@ -200,251 +185,465 @@ class OkumaHatasi(Exception):
         self.govde, self.ret = govde, ret  # ret: site isteği bilerek reddetti
 
 
-def api_getir(yol):
+def getir(url, tur):
+    """tur: 'json' ya da 'html'. Beklenen türde 200 yanıtı değilse OkumaHatasi."""
+    kabul = {"json": "application/json", "html": "text/html"}[tur]
     try:
-        r = requests.get(SITE + yol, timeout=30,
-                         headers={"User-Agent": KIMLIK, "Accept": "application/json"})
+        r = requests.get(url, timeout=30, headers={"User-Agent": KIMLIK, "Accept": kabul})
     except requests.RequestException as e:
         raise OkumaHatasi(f"siteye bağlanılamadı ({type(e).__name__})")
     r.encoding = "utf-8"
-    if any(k in r.text[:3000].lower() for k in RET_IPUCLARI) and "json" not in r.headers.get("content-type", "") \
-            or r.status_code in (401, 403, 406, 415, 429):
+    ipucu = any(k in r.text[:3000].lower() for k in RET_IPUCLARI)
+    if r.status_code in RET_KODLARI or (ipucu and (tur == "json" or r.status_code != 200)):
         raise OkumaHatasi(f"site isteği reddetti (bot koruması, HTTP {r.status_code})", r.text, ret=True)
     if r.status_code != 200:
         raise OkumaHatasi(f"HTTP {r.status_code}", r.text)
+    return r.text
+
+
+class Fitness:
+    ad, durum, kanal = "Fitness", "durum.json", "NTFY_KANAL"
+    site = "https://tvgfbf.gov.tr"
+    sayfa = f"{site}/duyurular"
+    baslangic_sessiz = True
+
+    @staticmethod
+    def uygun(baslik, kategori="", icerik=""):
+        """Sadece 2. kademe fitness/vücut geliştirme ilanı (bilek güreşi hariç)."""
+        b, k = katla(baslik), katla(kategori)
+        if re.search(r"bilek\s*gures", b + " " + k) and not ("fitness" in b or "vucut" in b):
+            return False
+        if kademeler(b):
+            return 2 in kademeler(b)
+        # Başlıkta kademe numarası yoksa ilanın metnine bakılır
+        return ("kademe" in b or ("antren" in b and "kurs" in b)) and 2 in kademeler(duz_metin(icerik))
+
+    @classmethod
+    def oku(cls, kisa):
+        """(uygun ilanlar {kimlik: ilan}, toplam kayıt, en yeni kaydın tarihi)"""
+        govde = getir(f"{cls.site}/api/duyurular?page=1&per_page={10 if kisa else 30}", "json")
+        try:
+            veri = json.loads(govde)["data"]
+            assert isinstance(veri, list)
+        except (ValueError, KeyError, TypeError, AssertionError):
+            ret = any(k in govde[:3000].lower() for k in RET_IPUCLARI)
+            raise OkumaHatasi("site isteği reddetti (bot koruması)" if ret else "beklenmeyen yanıt yapısı", govde, ret)
+        ilanlar, tarihler = {}, []
+        for x in veri:
+            if x.get("status") not in (None, "aktif") or not x.get("id") or not x.get("title"):
+                continue
+            t = tarih_coz(x.get("published_date")) or tarih_coz(x.get("created_at"))
+            tarihler.append(t)
+            baslik = duz_metin(x["title"])[:250]
+            if not cls.uygun(baslik, x.get("category"), x.get("content")):
+                continue
+            son, bulten = cls.ayrinti(x.get("content"))
+            ilanlar[f"duyuru:{x['id']}"] = {
+                "baslik": baslik, "tarih": t.strftime("%Y-%m-%d %H:%M") if t else None,
+                "link": f"{cls.sayfa}/{x.get('slug') or ''}".rstrip("/"),
+                "son_basvuru": son, "bulten": bulten}
+        if not tarihler:
+            raise OkumaHatasi("site yanıt verdi ama 0 duyuru döndü", govde)
+        return ilanlar, len(tarihler), max((t for t in tarihler if t), default=None)
+
+    @staticmethod
+    def ayrinti(icerik):
+        """İlan metnindeki 2. kademe satırından son başvuru tarihi ve bülten linki (bulunamazsa None)."""
+        bulten = next((html.unescape(url) for url, yazi in
+                       re.findall(r'(?s)<a\s[^>]*?href="(https?://[^"]+)"[^>]*>(.*?)</a>', str(icerik or ""))
+                       if 2 in kademeler(duz_metin(yazi))), None)
+        # '… 21 EYLÜL 2026 ÖN KAYIT TARİHLİ BURSA 2. KADEME KURS BÜLTENİNE ULAŞMAK İÇİN TIKLAYINIZ':
+        # 2. kademe ifadesinden önceki son tarih (aralıksa bitişi)
+        metin = katla(duz_metin(icerik))
+        for parca in metin.split("tiklayiniz"):
+            m = next((m for m in _ZINCIR.finditer(parca) if 2 in kademeler(m[0])), None)
+            if m and re.search("basvuru|kayit", parca):
+                gunler = tarihler(parca[:m.start()])
+                if gunler:
+                    return gunler[-1], bulten
+        gunler = {g for p in re.findall(r"son (?:basvuru|kayit).{0,40}", metin) for g in tarihler(p)[:1]}
+        return (gunler.pop() if len(gunler) == 1 else None), bulten
+
+    @staticmethod
+    def eski_mi(v, son_basari):
+        # Bot uzun süre okuyamadıysa o arada çıkanlar "eski" diye yutulmasın
+        sinir = simdi() - timedelta(days=ESKI_GUN)
+        if son_basari:
+            sinir = min(sinir, son_basari - timedelta(days=1))
+        t = tarih_coz(v["tarih"])
+        return bool(t and t < sinir)
+
+    @staticmethod
+    def ayni_mi(a, b):
+        """Silinip yeniden yayınlanan ilan: başlık aynı, son başvuru tarihi çelişmiyor."""
+        x, y = a.get("son_basvuru"), b.get("son_basvuru")
+        return katla(a["baslik"]) == katla(b["baslik"]) and (not x or not y or x == y)
+
+    @staticmethod
+    def zenginlestir(v):
+        return v
+
+    @staticmethod
+    def ozet(v):
+        son = tarih_coz(v.get("son_basvuru"))
+        return v["baslik"] + (f"\nSon başvuru: {tarih_yazi(son)}" if son else "")
+
+    @classmethod
+    def haber(cls, v):
+        return ("YENİ 2. KADEME KURS İLANI (Fitness)",
+                f"{cls.ozet(v)}\nYayın: {tarih_yazi(tarih_coz(v['tarih']), saat=True)}\n\nDokun, ilan açılsın.",
+                [("İlanı aç", v["link"]), ("2. kademe bülteni", v.get("bulten"))])
+
+
+class Pilates:
+    ad, durum, kanal = "Pilates", "durum_pilates.json", "NTFY_KANAL_PILATES"
+    site = "https://www.tcf.gov.tr"
+    sayfa = f"{site}/faaliyetler/"
+    baslangic_sessiz = False   # ilk açılışta başvurusu süren kurs varsa o da bildirilsin
+    SUTUNLAR = ["yil", "kategori", "baslik", "brans", "yer", "tarih"]
+
+    @staticmethod
+    def uygun(kategori, baslik, brans):
+        """Sadece Pilates 2. kademe kursu (bütünleme = sınav tekrarı, hariç)."""
+        b = katla(baslik)
+        return ("pilates" in katla(brans) + " " + b and "kurs" in katla(kategori) + " " + b
+                and 2 in kademeler(b) and "butunleme" not in b)
+
+    @classmethod
+    def oku(cls, kisa):
+        govde = getir(cls.sayfa, "html")
+        bozuk = "sayfa yapısı değişmiş, kurs tablosu okunamıyor"
+        for tablo in re.findall(r"(?s)<table.*?</table>", govde):
+            if [katla(duz_metin(h)) for h in re.findall(r"(?s)<th[ >].*?</th>", tablo)][:6] == cls.SUTUNLAR:
+                break
+        else:
+            ret = any(k in govde[:3000].lower() for k in RET_IPUCLARI)
+            raise OkumaHatasi("site isteği reddetti (bot koruması)" if ret else bozuk, govde, ret)
+        ilanlar, toplam, bozuk_satir = {}, 0, 0
+        for satir in re.findall(r"(?s)<tr[ >].*?</tr>", tablo):
+            hucre = [duz_metin(h) for h in re.findall(r"(?s)<td[ >].*?</td>", satir)]
+            if not hucre:
+                continue  # başlık satırı
+            toplam += 1
+            if len(hucre) != 7:
+                bozuk_satir += 1  # tek tük bozuk satır botu kör etmesin
+                continue
+            if cls.uygun(hucre[1], hucre[2], hucre[3]):
+                link = re.search(r'href="(https?://[^"]+/faaliyetler/([^"/]+)/?)"', satir)
+                gun = re.search(r"(\d\d\.\d\d\.\d{4})\s*[-–]\s*(\d\d\.\d\d\.\d{4})", hucre[5])
+                kimlik = link[2] if link else katla(f"{hucre[2]} {hucre[4]} {hucre[5]}")
+                ilanlar[f"kurs:{kimlik}"] = {
+                    "baslik": hucre[2], "sehir": hucre[4], "tarih": gun and gun[1], "bitis": gun and gun[2],
+                    "link": html.unescape(link[1]) if link else cls.sayfa}
+        if bozuk_satir * 10 > toplam:
+            raise OkumaHatasi(bozuk, govde)
+        if not toplam:
+            raise OkumaHatasi("site yanıt verdi ama kurs listesi boş", govde)
+        return ilanlar, toplam, None
+
+    @staticmethod
+    def eski_mi(v, son_basari):
+        t = tarih_coz(v["tarih"])
+        return bool(t and t.date() < simdi().date())
+
+    @staticmethod
+    def ayni_mi(a, b):
+        return False  # her kursun kendi sayfası var; aynı şehirde ikinci grup ayrı kontenjandır
+
+    @classmethod
+    def zenginlestir(cls, v):
+        """Kursun sayfasından son kayıt tarihi ve bülten; alınamazsa bildirim onlarsız gider."""
+        try:
+            time.sleep(1)
+            sayfa = getir(v["link"], "html")
+        except OkumaHatasi as e:
+            log(f"Kurs ayrıntısı alınamadı ({e}), bildirim ayrıntısız gidecek")
+            return v
+        m = re.search(r"(?s)Son Kay\w*t Tarihi\s*(?:<[^>]+>\s*)*(\d{1,2}\.\d{1,2}\.\d{4})", sayfa)
+        b = re.search(r'(?s)data-src="(https?://[^"]+)"[^>]*>\s*<p>\s*Kurs B', sayfa)
+        return {**v, "son_basvuru": m and m[1], "bulten": b and html.unescape(b[1])}
+
+    @staticmethod
+    def ozet(v):
+        bas, bit, son = tarih_coz(v["tarih"]), tarih_coz(v["bitis"]), tarih_coz(v.get("son_basvuru"))
+        satirlar = [f"Şehir: {v['sehir'] or 'yazılmamış'}",
+                    f"Kurs: {tarih_yazi(bas)}" + (f" – {tarih_yazi(bit)}" if bit and bit != bas else "")]
+        if son:
+            satirlar.append(f"Son başvuru: {tarih_yazi(son)}")
+        if bas and bas.date() < simdi().date():
+            satirlar.append("(Sitedeki tarih geçmiş görünüyor, sayfadan kontrol et.)")
+        return "\n".join(satirlar)
+
+    @classmethod
+    def haber(cls, v):
+        return (f"Yeni Pilates 2. Kademe kursu: {v['sehir']}",
+                f"{cls.ozet(v)}\n\nBaşvuru: e-Devlet > Spor Bilgi Sistemi > Spor Elemanı > Kurs Başvuru\n"
+                "Kontenjan başvuru sırasına göre doluyor, erken başvur.",
+                [("Kursu aç", v["link"]), ("Kurs bülteni", v.get("bulten"))])
+
+
+BOTLAR = {"fitness": Fitness, "pilates": Pilates}
+
+
+# ══════════════════════════════ DURUM (hafıza) ══════════════════════════════
+def durum_yukle(bot):
+    d = {"surum": DURUM_SURUMU, "gorulen": {}, "baz_alindi": False, "son_basari": None,
+         "son_ilan": damga(), "okumalar": {}, "sorunlar": {}, "alarm": None}
+    dosya = Path(bot.durum)
+    if not dosya.exists():
+        return d
+    # Bozuk dosyada bilerek hata verip dururuz: sessizce sıfırlamak yeni ilanları yutardı.
+    eski = json.loads(dosya.read_text(encoding="utf-8"))
+    if eski.get("surum") == DURUM_SURUMU:
+        d.update(eski)
+        return d
+    if eski.get("surum") != 4 or bot is not Fitness:
+        raise SystemExit(f"{bot.durum} sürümü tanınmıyor: {eski.get('surum')}")
+    k = eski["kaynaklar"]["duyurular"]
+    d.update(baz_alindi=k["baz_alindi"], son_basari=k["son_basari"], okumalar=eski["okumalar"],
+             gorulen={kimlik: v for kimlik, v in eski["gorulen"].items()
+                      if kimlik.startswith("duyuru:") and bot.uygun(v["baslik"], v.get("kategori"))})
+    log(f"Hafıza v4 → v5: {len(eski['gorulen'])} kayıttan {len(d['gorulen'])} tanesi 2. kademe, onlar korundu")
+    return d
+
+
+def durum_yaz(bot, durum):
+    gecici = Path(bot.durum).with_suffix(".tmp")
+    gecici.write_text(json.dumps(durum, ensure_ascii=False, indent=1), encoding="utf-8")
+    gecici.replace(bot.durum)  # yarım yazılmış dosya kalmasın
+
+
+def git(*args):
+    return subprocess.run(["git", *args], capture_output=True, text=True, encoding="utf-8",
+                          errors="replace", timeout=60)
+
+
+def repoya_kaydet(bot):
+    """Botun hafızasını hemen push'lar; çalışma aniden kapansa bile bildirimler tekrarlanmaz.
+    Her denemede uzak dalın ucuna geçilip SADECE kendi dosyası eklenir: diğer botla çakışamaz."""
+    if not os.environ.get("GITHUB_ACTIONS"):
+        return True
+    dal = os.environ.get("GITHUB_REF_NAME", "main")
+    p = None
     try:
-        veri = r.json()
-    except ValueError:
-        raise OkumaHatasi("yanıt JSON değil", r.text)
-    if not isinstance(veri, dict) or not isinstance(veri.get("data"), list):
-        ret = any(k in r.text[:3000].lower() for k in RET_IPUCLARI)
-        raise OkumaHatasi("site isteği reddetti (bot koruması)" if ret else "beklenmeyen JSON yapısı", r.text, ret)
-    return veri["data"]
-
-
-def kaynak_oku(ad, adet=None):
-    """{kimlik: kayıt} döner. Geçici bağlantı hatasında bir kez daha dener; rette denemez."""
-    yol, kok, onek = KAYNAKLAR[ad]
-    if adet:
-        yol = re.sub(r"per_page=\d+", f"per_page={adet}", yol)
-    try:
-        veri = api_getir(yol)
-    except OkumaHatasi as e:
-        if e.ret:
-            raise
-        log(f"{ad}: {e}, 20 sn sonra bir kez daha denenecek")
-        time.sleep(20)
-        veri = api_getir(yol)
-    ogeler = {}
-    for x in veri:
-        if x.get("status") not in (None, "aktif") or not x.get("id") or not x.get("title"):
-            continue
-        t = tarih_coz(x.get("published_date") or x.get("created_at"))
-        ogeler[f"{onek}:{x['id']}"] = {
-            "baslik": " ".join(str(x["title"]).split())[:250],
-            "tarih": t.strftime("%Y-%m-%d %H:%M") if t else None,
-            "link": f"{SITE}{kok}{x.get('slug') or ''}".rstrip("/"),
-            "kategori": x.get("category") or "",
-        }
-    if ad == ZORUNLU and not ogeler:
-        raise OkumaHatasi("API yanıt verdi ama 0 duyuru döndü", json.dumps(veri)[:2000])
-    return ogeler
-
-
-def debug_kaydet(ad, govde):
-    if govde:
-        DEBUG.mkdir(exist_ok=True)
-        (DEBUG / f"{ad}_{simdi():%m%d_%H%M%S}.txt").write_text(govde[:200_000], encoding="utf-8")
+        for deneme in range(4):
+            if deneme:
+                time.sleep(2 * deneme)
+            for komut in (("fetch", "-q", "--depth=1", "origin", dal), ("reset", "-q", "FETCH_HEAD"),
+                          ("add", bot.durum)):
+                p = git(*komut)
+                if p.returncode:
+                    break
+            else:
+                if git("diff", "--staged", "--quiet").returncode == 0:
+                    return True  # uzakta zaten aynısı var
+                p = git("commit", "-q", "-m", f"Pusu durumu güncellendi ({bot.ad})")
+                if p.returncode == 0:
+                    p = git("push", "-q", "origin", f"HEAD:{dal}")
+                    if p.returncode == 0:
+                        return True
+        log(f"Hafıza repoya yazılamadı, sonraki turda denenecek: {p.stderr.strip()[-150:]}")
+    except subprocess.TimeoutExpired:
+        log("Hafıza repoya yazılamadı (git zaman aşımı), sonraki turda denenecek")
+    return False
 
 
 # ══════════════════════════════ ANA MANTIK ══════════════════════════════
 class Pusu:
-    def __init__(self):
-        self.durum = durum_yukle()
-        self.hatalar = {}       # şu an okunamayan kaynak → sebep
-        self.ardisik_hata = 0   # duyurular üst üste kaç kez okunamadı
+    def __init__(self, bot):
+        self.bot = bot
+        self.durum = durum_yukle(bot)
+        self.ardisik_hata = 0
         self.reddedildi = False
         self.ilk_tur = True
-        self.son_yan = -1e9
+        self.son_bekci = None
+        self.ayrinti = {}  # bildirimi gidemeyen ilanın sayfası her turda yeniden istenmesin
 
-    def k(self, ad):
-        return self.durum["kaynaklar"].setdefault(ad, {"baz_alindi": False, "son_basari": None})
-
-    # ── yeni kayıtlar ──
-    def isle(self, ad, ogeler):
-        gorulen, k, z = self.durum["gorulen"], self.k(ad), simdi()
+    # ── yeni ilanlar ──
+    def isle(self, ilanlar):
+        d, bot = self.durum, self.bot
+        gorulen, ilk_tanisma = d["gorulen"], not d["baz_alindi"]
+        son_basari = tarih_coz(d["son_basari"])
 
         def goruldu(kimlik, v):
-            gorulen[kimlik] = {**v, "ilk": z.isoformat(timespec="seconds")}
+            gorulen[kimlik] = {**v, "ilk": damga()}
 
-        for kimlik, v in ogeler.items():  # başlık/tarih düzeltmeleri sessizce güncellenir
+        yeniler = []
+        for kimlik, v in ilanlar.items():
             if kimlik in gorulen:
-                gorulen[kimlik].update(v)
-        yeniler = {kimlik: v for kimlik, v in ogeler.items() if kimlik not in gorulen}
-
-        if not k["baz_alindi"]:
-            for kimlik, v in yeniler.items():
-                goruldu(kimlik, v)
-            k["baz_alindi"] = True
-            log(f"{ad}: {len(yeniler)} kayıt baz alındı (ilk tanışma)")
-            if ad == ZORUNLU:
-                bildirim("Hafıza boştu; sitedeki mevcut duyurular 'görüldü' sayıldı. En yeniler:\n" +
-                         "\n".join(satir(v) for v in en_yeniler(ogeler.values(), 3)),
-                         "Pusu sıfırdan başladı", 3, ["information_source"])
-            return
-
-        # Bot uzun süre okuyamadıysa o arada çıkanlar "eski" diye yutulmasın
-        sinir = z - timedelta(days=ESKI_GUN)
-        son = tarih_coz(k.get("son_basari"))
-        if son:
-            sinir = min(sinir, son - timedelta(days=1))
-        taze = {}
-        for kimlik, v in yeniler.items():
-            t = tarih_coz(v["tarih"])
-            if t and t < sinir:
-                goruldu(kimlik, v)
-                log(f"{ad}: eski tarihli kayıt sessizce eklendi: {satir(v, 80)}")
+                gorulen[kimlik].update(v)  # başlık/tarih düzeltmeleri sessizce güncellenir
             else:
-                taze[kimlik] = v
-
-        # Kayıt ancak bildirimi gittiyse "görüldü" sayılır; gitmediyse sonraki çalışmada tekrar denenir
-        if len(taze) > TOPLU_ESIK:
-            onemli = any(onemli_mi(v["baslik"]) for v in taze.values())
-            fazla = f"\n… ve {len(taze) - 10} kayıt daha" if len(taze) > 10 else ""
-            if bildirim("\n".join(f"• {satir(v, 90)}" for v in en_yeniler(taze.values(), 10)) + fazla,
-                        f"{len(taze)} yeni kayıt" + (" (kurs/antrenörlük var!)" if onemli else ""),
-                        5 if onemli else 4, ["rotating_light"] if onemli else ["loudspeaker"]):
-                for kimlik, v in taze.items():
-                    goruldu(kimlik, v)
-            return
-        for kimlik, v in sorted(taze.items(), key=lambda kv: kv[1].get("tarih") or ""):
-            onemli = onemli_mi(v["baslik"])
-            log(f"YENİ ({ad}): {satir(v)} → {v['link']}")
-            if bildirim(f"{v['baslik']}\n\nYayın: {tarih_yazi(tarih_coz(v['tarih']), saat=True)}\n{v['link']}",
-                        "YENİ KURS / ANTRENÖRLÜK DUYURUSU!" if onemli else "Yeni TVGFBF duyurusu",
-                        5 if onemli else 4,
-                        ["rotating_light", "muscle"] if onemli else ["loudspeaker"], v["link"]):
+                yeniler.append((kimlik, v))
+        eskiler = [kimlik for kimlik, v in yeniler if bot.eski_mi(v, son_basari)]
+        # Pilates: tarihi geçmiş 1-2 yeni kayıt büyük ihtimalle yıl yazım hatasıdır, yutulmaz
+        eskileri_yut = ilk_tanisma or bot is Fitness or len(eskiler) > 2
+        taze = []
+        for kimlik, v in yeniler:
+            if (ilk_tanisma and bot.baslangic_sessiz) or (kimlik in eskiler and eskileri_yut):
                 goruldu(kimlik, v)
+                continue
+            sinir = simdi() - timedelta(days=TEKRAR_GUN)
+            if any(bot.ayni_mi(v, e) and tarih_coz(e.get("ilk")) and tarih_coz(e["ilk"]) >= sinir
+                   for e in list(gorulen.values()) + [{**t, "ilk": damga()} for _, t in taze]):
+                log(f"Yeniden yayınlanmış ilan, tekrar bildirilmedi: {v['baslik']}")
+                goruldu(kimlik, v)
+                continue
+            taze.append((kimlik, v))
+        if ilk_tanisma:
+            d["baz_alindi"] = True
+            log(f"İlk tanışma: {len(gorulen)} mevcut kayıt sessizce görüldü sayıldı")
+        if not taze:
+            d["sorunlar"].pop("bildirim", None)
+            return
 
-    # ── körlük alarmı: tüm kaynaklar için TEK mesaj, sadece uzun kesintide ──
-    def alarm_kontrol(self):
-        z, alarm = simdi(), self.durum.get("alarm")
-        uzun = {}
-        for ad, sebep in self.hatalar.items():
-            k = self.k(ad)
-            bas = tarih_coz(k.get("son_basari")) or tarih_coz(k.setdefault("ilk_hata", z.isoformat(timespec="seconds")))
-            if z - bas >= timedelta(hours=ALARM_SAAT):
-                uzun[ad] = f"• {ad}: {sebep}\n  son başarılı okuma: {tarih_yazi(bas, saat=True)}"
+        # İlan ancak bildirimi gittiyse "görüldü" sayılır; gitmediyse sonraki turda tekrar denenir
+        taze = taze[:15]
+        for kimlik, v in taze:
+            if kimlik not in self.ayrinti:
+                self.ayrinti[kimlik] = bot.zenginlestir(v)
+                log(f"YENİ İLAN: {v['baslik']} · {v.get('sehir') or v['tarih']} → {v['link']}")
+        taze = [(kimlik, self.ayrinti[kimlik]) for kimlik, _ in taze]
+        if len(taze) == 1:
+            baslik, mesaj, eylemler = bot.haber(taze[0][1])
+            link = taze[0][1]["link"]
+        else:  # aynı anda çıkanlar tek mesajda
+            baslik, link, eylemler = f"{len(taze)} yeni 2. Kademe kursu ({bot.ad})", bot.sayfa, [("Listeyi aç", bot.sayfa)]
+            mesaj = "\n\n".join(f"{i}) {bot.ozet(v)}\n{v['link']}" for i, (_, v) in enumerate(taze, 1))
+            if len(mesaj.encode()) > 3800:  # ntfy sınırı 4096 bayt
+                mesaj = "\n\n".join(f"{i}) {bot.ozet(v)}" for i, (_, v) in enumerate(taze, 1))
+        if bildirim(kanal(bot.kanal), baslik, mesaj, link, 5, ["rotating_light"], eylemler):
+            for kimlik, v in taze:
+                goruldu(kimlik, v)
+            d["son_ilan"] = damga()
+            d["sorunlar"].pop("bildirim", None)
+        else:
+            self.sorun("bildirim", "yeni kurs ilanı var ama bildirimi telefona gönderilemiyor")
+
+    # ── sorunlar: sadece uzun süren ve ilgilenmeye değer olanlar, hepsi tek mesajda ──
+    def sorun(self, ad, sebep):
+        self.durum["sorunlar"].setdefault(ad, {"bas": damga()})["sebep"] = sebep
+
+    def sorun_kontrol(self):
+        z, d = simdi(), self.durum
+        sorunlar, alarm = d["sorunlar"], d["alarm"]
+        uzun = {ad: s for ad, s in sorunlar.items() if z - tarih_coz(s["bas"]) >= SORUN_ESIK[ad]}
         if uzun:
-            if alarm:
-                bayat = all("bayat" in self.hatalar[ad] for ad in uzun)
-                bekle = timedelta(hours=BAYAT_HATIRLATMA_SAAT if bayat else HATIRLATMA_SAAT)
+            if not SORUN_SAATLERI[0] <= z.hour < SORUN_SAATLERI[1]:
+                return
+            if alarm and set(uzun) <= set(alarm["adlar"]):
+                bekle = YAVAS_HATIRLATMA if set(uzun) <= YAVAS_SORUNLAR else HATIRLATMA
                 if z - tarih_coz(alarm["son_bildirim"]) < bekle:
                     return
-            if bildirim("Uzun süredir okunamıyor:\n" + "\n".join(uzun.values()) +
-                        "\n\nYeni duyuruları kaçırmamak için siteye kendin göz at (dokun, açılır).",
-                        "PUSU hâlâ kör" if alarm else "PUSU KÖR KALDI", 3 if alarm else 4, ["warning"]):
-                self.durum["alarm"] = {"baslangic": alarm["baslangic"] if alarm else z.isoformat(timespec="seconds"),
-                                       "son_bildirim": z.isoformat(timespec="seconds")}
-        elif alarm and not self.hatalar:
-            if bildirim("Site yeniden okunuyor, nöbete devam.", "PUSU tekrar görüyor", 3, ["white_check_mark"]):
-                self.durum["alarm"] = None
+            liste = "\n".join(f"• {s['sebep']}\n  ({tarih_yazi(tarih_coz(s['bas']), saat=True)} tarihinden beri)"
+                              for s in uzun.values())
+            if bildirim(kanal("NTFY_KANAL"), f"{self.bot.ad} botunda sorun var",
+                        f"{liste}\n\nBu sürede yeni ilan kaçabilir: dokunup siteye kendin göz at. "
+                        "Yarın da düzelmediyse bu mesajı Claude'a göster.", self.bot.sayfa, 4, ["warning"],
+                        [("Siteyi aç", self.bot.sayfa)]):
+                d["alarm"] = {"adlar": sorted(uzun), "son_bildirim": damga(z)}
+        elif alarm and not set(alarm["adlar"]) & set(sorunlar):
+            if bildirim(kanal("NTFY_KANAL"), f"{self.bot.ad} botu düzeldi", "Sorun kendiliğinden geçti, takip sürüyor.",
+                        self.bot.sayfa, 2, ["white_check_mark"]):  # 2 = sessiz bildirim
+                d["alarm"] = None
 
-    # ── 09:00 mesajı ──
-    def gunluk_rapor(self):
-        z, bugun = simdi(), simdi().date().isoformat()
-        if z.hour < GUNLUK_RAPOR_SAATI or self.durum.get("son_rapor") == bugun:
+    def bekci_kur(self):
+        """'Bot durdu' mesajını 8 saat ileri atar. Sadece tamamlanan turdan sonra çağrılır."""
+        if not os.environ.get("GITHUB_ACTIONS"):
             return
-        so = self.durum.get("son_okuma") or {}
-        son = tarih_coz(so.get("zaman"))
-        ok = sum(a for a, _ in self.durum["okumalar"].values())
-        hata = sum(b for _, b in self.durum["okumalar"].values())
-        liste = "\n".join(f"{i}) {satir(v)}" for i, v in enumerate(so.get("en_yeni") or [], 1)) or "(hiç okunamadı)"
-        kaynak = "\n".join(f"❌ {ad}: {self.hatalar[ad]}" if ad in self.hatalar else f"✅ {ad}" for ad in KAYNAKLAR)
-        sorun = bool(self.durum.get("alarm"))
-        if bildirim(f"Sitede gördüğüm en yeni 3 duyuru:\n{liste}\n\n"
-                    f"Son başarılı okuma: {tarih_yazi(son, saat=True) + f' ({sure_yazi(z - son)} önce)' if son else 'YOK'}\n"
-                    f"Son 24 saat: {ok} başarılı / {hata} başarısız okuma\n{kaynak}\n"
-                    f"Takipteki kayıt: {len(self.durum['gorulen'])}\n\n"
-                    "Dokun → duyurular sayfası açılır, en üstteki 3 duyuruyla karşılaştır.",
-                    "Günlük kontrol" + (" ⚠️" if sorun else ""), 4 if sorun else 2, ["eyes"]):
-            self.durum["son_rapor"] = bugun
+        if self.son_bekci is not None and time.monotonic() - self.son_bekci < BEKCI_YENILE_SN:
+            return
+        t = simdi() + timedelta(hours=BEKCI_SAAT)
+        if t.hour < SORUN_SAATLERI[0]:
+            t = t.replace(hour=SORUN_SAATLERI[0], minute=5)
+        elif t.hour >= SORUN_SAATLERI[1]:
+            t = (t + timedelta(days=1)).replace(hour=SORUN_SAATLERI[0], minute=5)
+        link = f"https://github.com/{os.environ.get('GITHUB_REPOSITORY', '')}/actions"
+        if ntfy({"topic": kanal("NTFY_KANAL"), "title": f"{self.bot.ad} botu durmuş",
+                 "message": f"{BEKCI_SAAT} saatten uzun süredir hiç çalışmadı, yeni ilanlar bildirilmiyor.\n\n"
+                            "Bu mesajı Claude'a göster. O zamana kadar siteye kendin göz at.",
+                 "priority": 4, "tags": ["warning"], "click": link,
+                 "actions": [{"action": "view", "label": "Siteyi aç", "url": self.bot.sayfa}],
+                 "delay": str(int(t.timestamp())), "sequence_id": f"pusu-bekci-{self.bot.ad.lower()}"}, 1):
+            if self.son_bekci is None:
+                log(f"Bekçi kuruldu: bot durursa {tarih_yazi(t, saat=True)} civarı haber verir")
+            self.son_bekci = time.monotonic()
 
     # ── tek tur ──
-    def oku(self, ad):
-        """Kaynağı okur ve işler; başarılıysa True."""
+    def oku(self):
         # İlk turda ve her aksaklıktan sonra uzun liste: arada çıkanların hiçbiri atlanmasın
-        kisa = ad == ZORUNLU and not self.ilk_tur and not self.ardisik_hata
-        try:
-            ogeler = kaynak_oku(ad, KISA_LISTE if kisa else None)
-        except OkumaHatasi as e:
-            log(f"{ad}: OKUNAMADI - {e}")
-            if ad not in self.hatalar:
-                debug_kaydet(ad, e.govde)
-            self.hatalar[ad] = str(e)
-            self.reddedildi |= e.ret
-            return False
-        self.isle(ad, ogeler)
-        en_yeni = en_yeniler(ogeler.values(), 3)
-        if self.ilk_tur:
-            log(f"{ad}: {len(ogeler)} kayıt okundu. En yeniler:")
-            for v in en_yeni:
-                log(f"   • {satir(v, 80)}")
-        if ad == ZORUNLU:
-            t = tarih_coz(en_yeni[0]["tarih"])
-            if not t or simdi() - t > timedelta(days=BAYAT_GUN):
-                self.hatalar[ad] = f"en yeni duyuru {tarih_yazi(t)} tarihli, veri bayat olabilir"
-                return True  # site yanıt veriyor; ara vermeye gerek yok ama alarm sayacı işler
-            self.durum["son_okuma"] = {"zaman": simdi().isoformat(timespec="seconds"), "en_yeni": en_yeni}
-        self.k(ad)["son_basari"] = simdi().isoformat(timespec="seconds")
-        self.k(ad).pop("ilk_hata", None)
-        self.hatalar.pop(ad, None)
-        return True
+        kisa = not self.ilk_tur and not self.ardisik_hata
+        for deneme in (1, 2):
+            try:
+                return self.bot.oku(kisa)
+            except OkumaHatasi as e:
+                if e.ret or deneme == 2:
+                    raise
+                log(f"{e}, 20 sn sonra bir kez daha denenecek")
+                time.sleep(20)
+            except Exception as e:  # sitenin beklenmedik verisi botu çökertmesin
+                traceback.print_exc()
+                raise OkumaHatasi(f"beklenmeyen veri ({type(e).__name__})")
 
     def tur(self):
         self.reddedildi = False
-        if self.oku(ZORUNLU):
-            self.ardisik_hata = 0
-            if time.monotonic() - self.son_yan >= YAN_KAYNAK_SN:
-                self.son_yan = time.monotonic()
-                for ad in KAYNAKLAR:
-                    if ad != ZORUNLU:
-                        time.sleep(2)
-                        self.oku(ad)
-            self.ilk_tur = False
-        else:  # site bizi almıyor: diğer kaynaklarla kapıyı zorlamayız
+        d, z = self.durum, simdi()
+        try:
+            ilanlar, toplam, en_yeni = self.oku()
+        except OkumaHatasi as e:
+            log(f"OKUNAMADI - {e}")
+            if "okuma" not in d["sorunlar"] and e.govde:
+                DEBUG.mkdir(exist_ok=True)
+                (DEBUG / f"{self.bot.ad}_{z:%m%d_%H%M%S}.txt").write_text(e.govde[:200_000], encoding="utf-8")
+            self.sorun("okuma", f"site okunamıyor: {e}")
+            self.reddedildi = e.ret
             self.ardisik_hata += 1
-            for ad in KAYNAKLAR:
-                self.hatalar.setdefault(ad, self.hatalar[ZORUNLU])
+        else:
+            if self.ilk_tur:
+                log(f"{toplam} kayıt okundu, {len(ilanlar)} tanesi 2. kademe. En yenileri:")
+                for v in list(ilanlar.values())[:3]:
+                    log(f"   • {v['baslik']} · {v.get('sehir', '')} {v['tarih']}")
+            self.isle(ilanlar)
+            self.ilk_tur, self.ardisik_hata = False, 0
+            d["son_basari"] = damga()
+            d["sorunlar"].pop("okuma", None)
+            if en_yeni and z - en_yeni > timedelta(days=BAYAT_GUN):
+                self.sorun("bayat", f"sitedeki en yeni duyuru {tarih_yazi(en_yeni)} tarihli, liste güncellenmiyor olabilir")
+            else:
+                d["sorunlar"].pop("bayat", None)
+            if z - tarih_coz(d["son_ilan"]) > timedelta(days=SESSIZLIK_GUN):
+                self.sorun("sessizlik", f"{SESSIZLIK_GUN} gündür hiç 2. kademe ilanı görmedim; "
+                                        "site ilanları başka biçimde yayınlıyor olabilir")
+            else:
+                d["sorunlar"].pop("sessizlik", None)
 
-        z = simdi()
         sinir = f"{z - timedelta(hours=24):%Y-%m-%dT%H}"
-        self.durum["okumalar"] = {s: v for s, v in self.durum["okumalar"].items() if s > sinir}
-        self.durum["okumalar"].setdefault(f"{z:%Y-%m-%dT%H}", [0, 0])[ZORUNLU in self.hatalar] += 1
-        self.alarm_kontrol()
-        self.gunluk_rapor()
+        d["okumalar"] = {s: v for s, v in d["okumalar"].items() if s > sinir}
+        d["okumalar"].setdefault(f"{z:%Y-%m-%dT%H}", [0, 0])["okuma" in d["sorunlar"]] += 1
+        self.sorun_kontrol()
 
     def onemli_durum(self):
         """Kaybolursa bildirim tekrarına yol açacak alanlar: değişince hemen repoya yazılır."""
-        d = self.durum
-        return json.dumps([sorted(d["gorulen"]), d["alarm"], d["son_rapor"]])
+        return json.dumps([sorted(self.durum["gorulen"]), self.durum["alarm"]])
 
     # ── nöbet ──
     def calis(self, tek_tur=False):
         baslangic, son_kayit, ara = time.monotonic(), time.monotonic(), 0
-        kayitli = self.onemli_durum()
-        tur_no = 0
+        kayitli, tur_no = self.onemli_durum(), 0
         while True:
             t0 = time.monotonic()
             tur_no += 1
             self.tur()
-            durum_yaz(self.durum)
+            durum_yaz(self.bot, self.durum)
             if self.onemli_durum() != kayitli or time.monotonic() - son_kayit >= KAYIT_SN:
                 yeni = self.onemli_durum()
-                if repoya_kaydet():
+                if repoya_kaydet(self.bot):
                     kayitli, son_kayit = yeni, time.monotonic()
+                    self.durum["sorunlar"].pop("hafıza", None)
+                else:
+                    self.sorun("hafıza", "bot hafızasını kaydedemiyor, aynı ilan tekrar tekrar bildirilebilir")
+            self.bekci_kur()
             if tur_no % 15 == 1:
-                log(f"Tur {tur_no}: {'okunamıyor' if ZORUNLU in self.hatalar else 'nöbet sürüyor'}")
+                log(f"Tur {tur_no}: {'okunamıyor' if self.ardisik_hata else 'nöbet sürüyor'}")
             if tek_tur or time.monotonic() - baslangic >= NOBET_SN:
                 log("Nöbet bitti, sıradaki çalışma devralacak")
                 return
@@ -461,31 +660,28 @@ class Pusu:
                 time.sleep(max(5, TUR_SN - (time.monotonic() - t0)))
 
 
-def listele():
-    for i, ad in enumerate(KAYNAKLAR):
-        if i:
-            time.sleep(2)
-        ogeler = kaynak_oku(ad)
-        print(f"\n=== {ad}: {len(ogeler)} kayıt ===")
-        for v in en_yeniler(ogeler.values(), 30):
-            print(f"  {'[ÖNEMLİ] ' if onemli_mi(v['baslik']) else ''}{satir(v)}\n      {v['link']}")
-
-
 def main():
     for akis in (sys.stdout, sys.stderr):  # Windows konsolunda Türkçe karakter hatası olmasın
         akis.reconfigure(encoding="utf-8", errors="replace")
+    secim = [a for a in sys.argv[1:] if not a.startswith("--")]
+    if len(secim) != 1 or secim[0] not in BOTLAR:
+        raise SystemExit("Kullanım: python pusu.py fitness|pilates [--tek-tur | --listele]")
+    bot = BOTLAR[secim[0]]
     if "--listele" in sys.argv:
-        return listele()
-    if not re.fullmatch(r"[A-Za-z0-9_-]{1,64}", NTFY_KANAL):
-        raise SystemExit("HATA: NTFY_KANAL tanımlı değil ya da geçersiz (sadece harf, rakam, - ve _). "
-                         "GitHub → Settings → Secrets and variables → Actions → NTFY_KANAL")
-    p = Pusu()
+        ilanlar, toplam, _ = bot.oku(kisa=False)
+        print(f"{bot.ad}: {toplam} kayıt okundu, {len(ilanlar)} tanesi 2. kademe")
+        for v in ilanlar.values():
+            print("-", bot.ozet(v).replace("\n", " · "), v["link"])
+        return
+    for ad in {"NTFY_KANAL", bot.kanal}:
+        if not re.fullmatch(r"[A-Za-z0-9_-]{1,64}", kanal(ad)):
+            raise SystemExit(f"HATA: {ad} tanımlı değil ya da geçersiz (sadece harf, rakam, - ve _). "
+                             "GitHub → Settings → Secrets and variables → Actions")
+    p = Pusu(bot)
     try:
         p.calis(tek_tur="--tek-tur" in sys.argv)
-    except KeyboardInterrupt:
-        log("Durduruldu")
     finally:
-        durum_yaz(p.durum)  # beklenmedik hatada bile gönderilmiş bildirimler tekrarlanmasın
+        durum_yaz(bot, p.durum)  # beklenmedik hatada bile gönderilmiş bildirimler tekrarlanmasın
 
 
 if __name__ == "__main__":

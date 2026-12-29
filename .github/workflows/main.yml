@@ -6,21 +6,31 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write           # durum.json'ı repoya kaydedebilmek için
-
-concurrency:
-  group: pusu
-  cancel-in-progress: false  # nöbet ~5 saat sürer; sıradaki çalışma kuyrukta bekleyip devralır
+  contents: write           # hafıza dosyalarını repoya kaydedebilmek için
 
 jobs:
   pusu:
+    name: ${{ matrix.bot }}
     runs-on: ubuntu-latest
     timeout-minutes: 345
+    strategy:
+      fail-fast: false      # bir bot bozulursa diğeri etkilenmesin
+      matrix:
+        include:
+          - { bot: fitness, hafiza: durum.json }
+          - { bot: pilates, hafiza: durum_pilates.json }
+    concurrency:
+      group: pusu-${{ matrix.bot }}
+      cancel-in-progress: false  # nöbet ~5 saat sürer; sıradaki çalışma kuyrukta bekleyip devralır
     env:
-      NTFY_KANAL: ${{ secrets.NTFY_KANAL }}   # zorunlu: Settings → Secrets and variables → Actions
+      NTFY_KANAL: ${{ secrets.NTFY_KANAL }}                  # fitness ilanları + iki botun sorunları
+      NTFY_KANAL_PILATES: ${{ secrets.NTFY_KANAL_PILATES }}  # pilates ilanları
       PYTHONUNBUFFERED: "1"
     steps:
       - uses: actions/checkout@v5
+        with:
+          # Kuyrukta beklerken hafıza değişmiş olabilir: tetiklendiği andaki değil, dalın SON hâli
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-python@v6
         with:
@@ -35,17 +45,21 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
 
       - name: Pusu Kodunu Çalıştır
-        run: python pusu.py
+        run: python pusu.py ${{ matrix.bot }}
 
       - name: Hafızayı Kaydet
         if: always()
+        env:
+          HAFIZA: ${{ matrix.hafiza }}
         run: |
-          git add durum.json
-          git diff --staged --quiet || git commit -q -m "Pusu durumu güncellendi"
-          for i in 1 2 3; do
-            git push -q origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+          [ -f "$HAFIZA" ] || exit 0
+          for i in 1 2 3 4 5; do
+            # Dalın ucuna geçip sadece bu botun dosyasını ekle: diğer botla çakışmaz
+            git fetch -q --depth=1 origin "$GITHUB_REF_NAME" && git reset -q FETCH_HEAD && git add "$HAFIZA" || { sleep 3; continue; }
+            git diff --staged --quiet && exit 0
+            git commit -q -m "Pusu durumu güncellendi (${{ matrix.bot }})"
+            git push -q origin "HEAD:$GITHUB_REF_NAME" && exit 0
             sleep 3
-            git pull -q --rebase origin "${GITHUB_REF_NAME}"
           done
           echo "::error::Hafıza kaydedilemedi, bildirimler tekrarlanabilir"
           exit 1
@@ -54,7 +68,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: pusu-debug-${{ github.run_number }}
+          name: pusu-debug-${{ matrix.bot }}-${{ github.run_number }}
           path: debug/
           retention-days: 3
           if-no-files-found: ignore
