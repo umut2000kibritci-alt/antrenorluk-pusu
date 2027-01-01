@@ -614,10 +614,6 @@
  "son_basari": "2027-01-01T02:59:21+03:00",
  "son_ilan": "2026-12-29T20:55:52+03:00",
  "okumalar": {
-  "2026-12-31T08": [
-   60,
-   0
-  ],
   "2026-12-31T09": [
    60,
    0
@@ -709,6 +705,10 @@
   "2027-01-01T07": [
    0,
    10
+  ],
+  "2027-01-01T08": [
+   0,
+   1
   ]
  },
  "sorunlar": {
@@ -717,5 +717,10 @@
    "sebep": "site okunamıyor: site yanıt verdi ama kurs listesi boş"
   }
  },
- "alarm": null
+ "alarm": {
+  "adlar": [
+   "okuma"
+  ],
+  "son_bildirim": "2027-01-01T08:01:21+03:00"
+ }
 }
