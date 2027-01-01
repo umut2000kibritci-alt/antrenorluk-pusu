@@ -41,7 +41,7 @@ from zoneinfo import ZoneInfo
 import requests
 
 # ══════════════════════════════ AYARLAR ══════════════════════════════
-KIMLIK = "PusuDuyuruTakip/5.0 (kisisel duyuru takibi)"
+KIMLIK = "PusuDuyuruTakip/5.1 (kisisel duyuru takibi)"
 TUR_SN = 60                 # kaynak bu aralıkla okunur
 ARA_SN = 10 * 60            # site reddederse / üst üste okunamazsa verilen ara
 ARA_HAKKI = 3               # bu kadar ara sonunda hâlâ okunamıyorsa çalışma biter
@@ -185,11 +185,13 @@ class OkumaHatasi(Exception):
         self.govde, self.ret = govde, ret  # ret: site isteği bilerek reddetti
 
 
-def getir(url, tur):
-    """tur: 'json' ya da 'html'. Beklenen türde 200 yanıtı değilse OkumaHatasi."""
+def getir(url, tur, form=None):
+    """tur: 'json' ya da 'html'; form verilirse sayfanın arama formu gönderilir.
+    Beklenen türde 200 yanıtı değilse OkumaHatasi."""
     kabul = {"json": "application/json", "html": "text/html"}[tur]
     try:
-        r = requests.get(url, timeout=30, headers={"User-Agent": KIMLIK, "Accept": kabul})
+        r = requests.request("POST" if form else "GET", url, data=form, timeout=30,
+                             headers={"User-Agent": KIMLIK, "Accept": kabul})
     except requests.RequestException as e:
         raise OkumaHatasi(f"siteye bağlanılamadı ({type(e).__name__})")
     r.encoding = "utf-8"
@@ -309,9 +311,37 @@ class Pilates:
         return ("pilates" in katla(brans) + " " + b and "kurs" in katla(kategori) + " " + b
                 and 2 in kademeler(b) and "butunleme" not in b)
 
+    ONCEKI_YIL_SN = 5 * 60
+    onceki_yil = None  # (okuma anı, ilanlar, toplam)
+
     @classmethod
     def oku(cls, kisa):
-        govde = getir(cls.sayfa, "html")
+        """Sayfa sadece içinde bulunulan yılda YAYINLANAN faaliyetleri listeler: 1 Ocak'ta boşalır, önceki
+        yılın kayıtları ayrı listede kalır. Yıl başında ikisi de okunur; boş liste ancak o zaman normaldir."""
+        z = simdi()
+        ilanlar, toplam = cls.liste(getir(cls.sayfa, "html"))
+        if z.month <= 2:
+            if not kisa or not cls.onceki_yil or time.monotonic() - cls.onceki_yil[0] >= cls.ONCEKI_YIL_SN:
+                time.sleep(1)
+                try:
+                    form = {"yilsec": str(z.year - 1), "kategorisec": "", "branssec": ""}
+                    onceki = cls.liste(getir(cls.sayfa, "html", form))
+                    if not onceki[1]:
+                        raise OkumaHatasi("önceki yılın kurs listesi de boş")
+                    cls.onceki_yil = (time.monotonic(), *onceki)
+                except OkumaHatasi as e:
+                    if not toplam:  # bu yılın boş listesinin normal olduğu doğrulanamadı
+                        raise
+                    log(f"Önceki yılın listesi okunamadı ({e}), bu yılınkiyle devam")
+            if cls.onceki_yil and (toplam or z.month == 1):
+                return {**cls.onceki_yil[1], **ilanlar}, toplam + cls.onceki_yil[2], None
+        if not toplam:
+            raise OkumaHatasi("site yanıt verdi ama kurs listesi boş")
+        return ilanlar, toplam, None
+
+    @classmethod
+    def liste(cls, govde):
+        """Faaliyet tablosundan (uygun ilanlar, toplam satır); tablo yoksa ya da yapısı bozuksa OkumaHatasi."""
         bozuk = "sayfa yapısı değişmiş, kurs tablosu okunamıyor"
         for tablo in re.findall(r"(?s)<table.*?</table>", govde):
             if [katla(duz_metin(h)) for h in re.findall(r"(?s)<th[ >].*?</th>", tablo)][:6] == cls.SUTUNLAR:
@@ -337,9 +367,7 @@ class Pilates:
                     "link": html.unescape(link[1]) if link else cls.sayfa}
         if bozuk_satir * 10 > toplam:
             raise OkumaHatasi(bozuk, govde)
-        if not toplam:
-            raise OkumaHatasi("site yanıt verdi ama kurs listesi boş", govde)
-        return ilanlar, toplam, None
+        return ilanlar, toplam
 
     @staticmethod
     def eski_mi(v, son_basari):
